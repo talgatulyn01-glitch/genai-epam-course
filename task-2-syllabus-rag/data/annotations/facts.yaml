@@ -1,0 +1,115 @@
+# Facts the authored documents assert, each checked against the original
+# source extraction by scripts/verify_dataset.py. `in_source` is the string
+# that must exist in the source document; `in_doc` is the form the authored
+# document must render it as.
+KAZ378_en:
+  verify_against: KAZ378
+  facts:
+    - label: "essay length 250-300 words"
+      in_source: "мин. 250 – макс. 300 сөз"
+      in_doc: "minimum 250 - maximum 300 words"
+    - label: "total number of essays is 12"
+      in_source: "Жалпы эссе саны – 12"
+      in_doc: "The total number of essays is 12"
+    - label: "Sunday 24:00 deadline"
+      in_source: "жексенбі күні  түнгі 24.00-ге дейін"
+      in_doc: "by 24:00 on Sunday"
+    - label: "08:00 grace window worth 1 point"
+      in_source: "таңғы сағат 08.00-ге дейін 1 ұпайға"
+      in_doc: "until 08:00 in the morning is given for 1 point"
+    - label: "three unexcused absences means failing"
+      in_source: "себепсіз үш сабақты босатқан жағдайда курстан өтпейді"
+      in_doc: "misses three classes without a valid reason"
+    - label: "one point deducted per unexcused absence"
+      in_source: "қорытынды бағадан 1 ұпай шегеріледі"
+      in_doc: "1 point is deducted from the final grade"
+    - label: "20 percent absence gives F"
+      in_source: "20 % -на қатыспаған студентке"
+      in_doc: "misses 20% of classes"
+    - label: "midterm is 30 percent"
+      in_source: "Аралық бақылау емтиханы  (30%)"
+      in_doc: "Midterm examination (30%)"
+    - label: "final is 30 percent"
+      in_source: "Қорытынды бақылау емтиханы  (30%)"
+      in_doc: "Final examination (30%)"
+    - label: "midterm duration two hours"
+      in_source: "2 сағат көлемінде"
+      in_doc: "within 2 hours"
+    - label: "12 quizzes of 5 questions"
+      in_source: "Жалпы тест саны – 12"
+      in_doc: "The total number of tests is 12"
+    - label: "quiz answered in 5 minutes"
+      in_source: "5 минут көлемінде"
+      in_doc: "within 5 minutes"
+    - label: "class times Tue/Thu 13:30-14:45"
+      in_source: "13:30-14:45"
+      in_doc: "13:30-14:45"
+    - label: "room 8.105"
+      in_source: "8.105"
+      in_doc: "room 8.105"
+    - label: "office hour Tuesday 15:00-16:00"
+      in_source: "Сейсенбі – 15.00-16.00"
+      in_doc: "Tuesday 15:00-16:00"
+    - label: "grade scale F band"
+      in_source: "F | 0%-49,9%"
+      in_doc: "F | 0% - 49.9%"
+    - label: "anomalous February midterm date in calendar table"
+      in_source: "21-Ақпан"
+      in_doc: "21 February"
+    - label: "submission through Turnitin"
+      in_source: "Turnitin"
+      in_doc: "Turnitin"
+
+DERIVED_term_dates:
+  verify_against: PLS120
+  facts:
+    - label: "PLS120 unit exam dates"
+      in_source: "September 3"
+      in_doc: "September 3"
+    - label: "PLS120 debate post window"
+      in_source: "Aug. 21-Nov. 20"
+      in_doc: "August 21 to November 20"
+    - label: "PLS120 Friday 23:59 deadline"
+      in_source: "before 23:59"
+      in_doc: "by 23:59"
+    - label: "PLS120 meeting time and place"
+      in_source: "TTh 12:00-13:15 Green Hall"
+      in_doc: "Tuesday and Thursday 12:00-13:15, Green Hall"
+    - label: "PLS120 debate posts counted as 9 in the table"
+      in_source: "AI Debate Posts (9 in all)"
+      in_doc: '"9 in all"'
+    - label: "PLS120 graded out of 10 posts"
+      in_source: "graded out of 10 posts"
+      in_doc: "out of 10 posts"
+    - label: "PHYS421 academic year stated as 2025"
+      verify_against: PHYS421
+      in_source: "Academic Year: 2025"
+      in_doc: "academic year as 2025"
+    - label: "KAZ378 fall break is week 8, week of 5 October"
+      verify_against: KAZ378
+      in_source: "8-апта  5-қазан аптасы"
+      in_doc: "week 8, the week of 5 October"
+    - label: "CSCI408 week 9 requirements and design milestone"
+      verify_against: CSCI408
+      in_source: "Requirements and Design document."
+      in_doc: "requirements and design document"
+    - label: "PHYS421 recitation Tuesday noon"
+      verify_against: PHYS421
+      in_source: "Recitations: T 12:00PM-1:15PM"
+      in_doc: "recitations Tuesday 12:00-13:15"
+    - label: "PLS120 fall break dates"
+      in_source: "Tuesday October 6 and Thursday October 8"
+      in_doc: "Tuesday October 6 and Thursday October 8"
+
+DERIVED_grade_scales:
+  verify_against: PHYS421
+  facts:
+    - label: "PHYS421 term assignments 70 percent"
+      in_source: "Term Assignments"
+      in_doc: "term assignments 70%"
+    - label: "PHYS421 grading deferred to NU policy"
+      in_source: "As per NU grading policy"
+      in_doc: '"As per NU grading policy"'
+    - label: "PHYS421 5 percent step"
+      in_source: "5% step"
+      in_doc: '"5% step"'
