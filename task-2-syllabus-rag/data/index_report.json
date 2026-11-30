@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-11-30T17:55:06",
+  "documents": [
+    "CSCI408",
+    "DERIVED_grade_scales",
+    "DERIVED_term_dates",
+    "KAZ378",
+    "KAZ378_en",
+    "PHYS421",
+    "PLS120"
+  ],
+  "chunks": 146,
+  "points_in_collection": 146,
+  "embedder": "openai:gemini-embedding-001",
+  "embedding_dim": 1536,
+  "hybrid_sparse_vectors": 146,
+  "by_course": {
+    "CSCI 408": 15,
+    "-": 18,
+    "KAZ 378": 47,
+    "PHYS 421": 18,
+    "PLS 120": 48
+  },
+  "by_language": {
+    "en": 99,
+    "kk": 26,
+    "en-translation": 21
+  },
+  "by_section_type": {
+    "course_facts": 3,
+    "course_description": 9,
+    "staff_contact": 5,
+    "learning_outcomes": 6,
+    "schedule": 45,
+    "assessment": 29,
+    "policy": 5,
+    "integrity_policy": 9,
+    "admin": 6,
+    "attendance_policy": 3,
+    "ai_policy": 15,
+    "outcome_mapping": 4,
+    "teaching_methods": 1,
+    "readings": 2,
+    "expectations": 1,
+    "student_support": 3
+  },
+  "by_doc_type": {
+    "syllabus": 89,
+    "derived_note": 18,
+    "syllabus_translation": 21,
+    "course_specification": 18
+  },
+  "chunks_flagged_llm_prompt": 10,
+  "words": {
+    "total": 13338,
+    "mean_per_chunk": 91.4,
+    "min": 3,
+    "max": 175
+  },
+  "timing_seconds": {
+    "embedding": 96.64,
+    "upsert": 0.32,
+    "total": 105.64
+  }
+}
