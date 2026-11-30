@@ -73,7 +73,9 @@ class OpenAICompatibleEmbedder(Embedder):
                 raise RuntimeError("EMBEDDINGS_PROVIDER=openai but OPENAI_API_KEY is empty")
             self.client = OpenAI(
                 api_key=cfg.openai_api_key,
-                base_url=cfg.openai_base_url or None,
+                # Never None: the SDK would then read OPENAI_BASE_URL itself, and an empty
+                # value in .env becomes base_url "" ("missing protocol" error).
+                base_url=cfg.openai_base_url or "https://api.openai.com/v1",
                 max_retries=3,
             )
             self.name = f"openai:{self.model}"
