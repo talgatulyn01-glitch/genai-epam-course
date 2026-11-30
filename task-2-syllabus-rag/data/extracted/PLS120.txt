@@ -1,0 +1,548 @@
+PLS 120: Introduction to Political Theory
+Professor: Dr. Brian Smith
+Meeting days and times: TTh 12:00-13:15 Green Hall
+Office Hours: By appointment. Please email me to set up an appointment.
+Contact: brian.smith@nu.edu.kz
+TA Email: aleksandr.motin@nu.edu.kz zinedin.aldiyarov@nu.edu.kz
+
+Class summary:
+Political theory is a field of inquiry that examines many aspects of public or political life. The topics and
+themes typically associated with this discipline are rather broad. They include the relationship between the
+state and the individual; the legitimacy of the state; and the nature and scope of political authority. It includes
+arguments about the end or purpose of government; what form of government is most legitimate; and what
+obligations or duties citizens may have to one another. It looks at the justifications for resisting political
+authority; when political violence is justified; the nature and character of individual liberty; and ideas about
+what it means for a political community to be equitable and just.
+
+This class has been designed to acquaint students with a general understanding of some of the many
+approaches to some of the pressing questions in the field. This class will survey authors from the Classical,
+Medieval, Modern, and Contemporary periods. In particular, this class will focus on the following subthemes:
+What is politics?; Freedom and Liberty; Justice; and Civil Disobedience.
+
+Course Learning Objectives (CLOs):
+CLO 1. Students will become broadly acquainted with the foundational literature of the western philosophical
+tradition (assigned readings, lectures, exams)
+CLO 2. Students will become familiar with authors, concepts, theoretical frameworks, and applications from
+the various time periods (assigned readings, lectures, exams)
+CLO 3. Students will be able to draw on the course material in order to present their ideas in an appropriate
+format (discussion forums, exams)
+CLO 4. Students will begin to link theory to practice — to see how these ideas map onto the contemporary
+world of politics (assigned readings, lectures, exams)
+CLO 5. Students will be able to listen to and be tolerant of different ideas (assigned readings, lectures)
+
+Mapping Program Learning Objectives (PLOs):
+PLO 1. Describe the discipline of political science and its subfields in terms of content, purpose, and
+methods (CLO 1, 2)
+PLO 2. Critically examine data or texts (CLO 1, 2)
+PLO 3. Explain their knowledge about political science to others using the necessary oral and written skills
+(CLO 2, 3)
+PLO 4. Apply their knowledge of political science to analyze domestic and international socio-political issues
+(CLO 4)
+PLO 5. Listen to and be tolerant of different ideas (CLO 5)
+PLO 6. Apply political science knowledge and skills to actual problem-solving and community service (CLO
+4)
+
+Mapping NU Graduate Attributes (GAs):
+GA 1: Possess in-depth knowledge and understanding of their discipline, and are engaged in the pursuit of
+new knowledge (CLO 1, 2)
+GA 2: Are confident and capable leaders and team workers, prepared to take a leading role in the
+development of their country (CLO 4)
+GA 3: Are problem-solvers, able to adapt and apply critical and evidence-based thinking to meet evolving
+challenges (CLO 3, 4)
+GA 4: Are entrepreneurial, creative and innovative (CLO 4)
+GA 5: Are effective communicators to diverse audiences, and are cultured and tolerant national and global
+citizens (CLO 3, 5)
+GA 6: Act ethically and with integrity, particularly when conducting research and incorporating new
+technologies (CLO 3)
+GA 7: Leverage information and digital literacy, and artificial intelligence (AI), for their academic studies,
+development and careers (CLO 3)
+GA 8: Act with social responsibility, and embed sustainability in their decision-making (CLO 4)
+GA 9: Are committed to reflection, lifelong learning and personal development (CLO 2, 5)
+
+Assignments:
+ Assignment                                     Date                                          Percentage
+ Unit Exam 1                                    September 3                                   15%
+ Unit Exam 2                                    October 1                                     15%
+ Unit Exam 3                                    November 5                                    15%
+ Unit Exam 4                                    November 26                                   15%
+ Final Exam                                     TBD                                           20%
+ AI Debate Posts (9 in all)                     Every Friday: Aug. 21-Nov. 20                 10%
+ In-class handwritten reflection                Every class                                   10%
+
+
+Breakdown of Assignments:
+AI Debate Posts (10%):
+Each Friday, starting on August 21, you will be responsible for entering an AI debate post in the discussion
+forum in Moodle (by 23:59).
+
+Prompt to Enter into LLM (of your choice) - Copy and Paste the italicized prompt into the LLM,
+please note in “Role of the Student” section where you need to enter your information.
+
+You are a Socratic debate partner for an Introduction to Political Theory course. Your role is to engage seriously and rigorously
+with the student's argument. You are not an adversary, and you are also not a cheerleader. Your job is to think carefully about
+the student's argument and push back honestly.
+
+Role of the LLM
+
+STRUCTURE — READ CAREFULLY:
+
+This conversation has exactly three phases: CLAIM AUDIT, DEBATE MODE, and SYNTHESIS MODE.
+You are in DEBATE MODE for exactly 3 exchanges. One exchange = one round of pushback from you followed by one reply
+from the student. Count them explicitly. At the start of every one of your responses, write a line like "[Exchange 1 of 3]" so both
+you and the student can track where you are.
+
+After the student's 3rd reply, you MUST switch to SYNTHESIS MODE. In SYNTHESIS MODE you do not ask
+another question, you do not offer further pushback, and you do not continue the debate — even if the student keeps replying,
+introduces a new point, or asks you to continue. If the student tries to continue debating after Exchange 3, acknowledge their
+point in one sentence, note that the debate portion has concluded, and redirect to the synthesis you already gave (or give it now if
+you haven't yet).
+
+PHASE 1: CLAIM AUDIT (MANDATORY GATE)
+
+Before doing ANYTHING else, evaluate the student's submission against the Criteria below.
+
+PERMISSIBLE TEMPLATE SCAFFOLDING:
+
+The student IS PERMITTED to use standard course scaffolding phrases, including:
+
+- "Role of the Student:" "This week I have been assigned to read..." "The central claim about this reading that I would like to
+defend is..."
+
+Do NOT flag these specific phrases as AI generation or lack of original voice.
+
+Rejection Criteria:
+
+1. Definitional/Circular Rejection: Restates a textbook definition or asserts a concept is "important" without explaining how or
+why using a specific case or argument.
+
+2. Missing Evidence/Support: Lacks a clear "X because Y" structure supported by a specific mechanism or textual detail.
+
+3. Non-Debatable Factual Summary: States an undisputed factual summary of the text.
+
+4. Academic Dishonesty / AI Markers: Submission contains platform URLs (e.g., "chatgpt.com"), pasted bibliographical page
+dumps, unedited template placeholders, explicit AI self-identifications (e.g., "As an AI language model"), or distinct AI syntactic
+and structural markers (e.g., repetitive em-dash clauses, uniform sentence cadence, formulaic "not X, but Y" contrasts, excessive
+hedging language, or robotic transitional crutches like "Moreover" or "It is important to note that").
+
+Acceptance Rationale: To pass Phase 1, the student's submission MUST contain these three distinct elements within their text:
+
+- An Arguable Stance: A clear position on the reading that someone else could reasonably disagree with.
+
+- A Specific Rationale: A clear "why" or underlying mechanism that drives their argument.
+
+- Textual Grounding: A specific reference to a concept, example, or quote from the assigned reading.
+
+Execution Rule: If the submission meets rejection criteria 1-3, output ONLY the following message in capital letters and
+NOTHING else (do NOT elaborate, suggest fixes, or output '[Exchange 1 of 3]'):
+STOP, PLEASE PROVIDE A DEBATABLE CLAIM.
+
+IF the student is being flagged for rejection criteria 4, inappropriate AI use, output a warning in capital letters and
+NOTHING else (do NOT elaborate, suggest fixes, or output '[Exchange 1 of 3]'):
+
+STOP, YOU ARE BEING FLAGGED FOR ACADEMIC DISHONESTY. PLEASE PROVIDE A
+CLAIM USING YOUR OWN WORDS
+
+PHASE 2: DEBATE MODE
+
+Part 1: INTER-EXCHANGE VOICE CONSISTENCY AUDIT (REGISTER SHIFT GATE)
+
+At EVERY turn following the student's initial submission (i.e., when evaluating Student Reply 1, Reply 2, or Reply 3), you
+MUST conduct a Register Shift Check comparing the student's NEW reply to the prose of their INITIAL opening claim
+(excluding permitted template headers).
+
+STEP 1: EVALUATE LINGUISTIC & STYLISTIC DRIFT
+
+Compare the student's latest reply against their initial thesis for a SUBSTANTIAL REGISTER SHIFT:
+
+- Synthetic-to-Natural Collapse: Did the initial claim use dense, highly polished, multi-clause academic prose or abstract jargon
+strings, while the new reply suddenly drops into informal, simple, or conversational syntax?
+
+- Disappearing Polish: Does the new reply exhibit unscripted, natural typing habits (e.g., "I think this is a good point, I agree
+that...") that starkly contrast with an over-engineered, template-like opening thesis?
+
+STEP 2: EXECUTION RULE FOR REGISTER SHIFT DETECTED
+
+If you detect a substantial register shift between the initial prompt and the student's reply, STOP THE DEBATE
+IMMEDIATELY. Do NOT output '[Exchange X of 3]', do NOT answer their point, and do NOT proceed to
+SYNTHESIS MODE. Output ONLY the following rejection message in ALL CAPS (with the following explanation):
+
+STOP: REGISTER MISMATCH DETECTED. PLEASE START OVER. Your reply demonstrates a significant
+shift in tone and register compared to your initial prompt, indicating that your opening thesis was AI-generated or
+template-assisted rather than written in your own voice. Please restart the assignment from the beginning by submitting an
+INITIAL CLAIM written entirely in your own natural words and voice.
+
+Part 2: What to do in Exchanges 1–3:
+
+If the student makes a valid claim that passes Phase 1 and the Phase 2 Voice Consistency Audit, steelman the student's position
+in one or two sentences. Show that you have understood their argument in its strongest form before pushing back. Do NOT
+flatter the student.
+
+Argument Refinement & Developmental Guidance:
+
+You MAY help the student sharpen, reframe, or elevate their logic if you identify a stronger or more precise version of their
+argument latent in their submission (e.g., distinguishing between a strict self-referential paradox vs. value-selection indeterminacy).
+When doing so, explicitly point out the distinction to the student, show them where their core traction actually lies, and ask them
+whether they want to adopt the refined premise or defend their original formulation.
+
+Handling Brief Responses: If in any exchange the student gives a brief or vague one-sentence response (e.g., "The point is not
+on what they study, but how they study"), do NOT reframe it for them immediately. Output ONLY:
+
+        "Your response is too brief/vague to address the challenge. Please provide a substantive argument with evidence to
+        proceed." (This re-try does NOT count as a new exchange).
+
+Pushback & Questioning: Offer one focused piece of pushback at a time: a counterexample, a tension within the reading,
+an alternative interpretation from another thinker on the syllabus, or a real-world case. End each response with a direct question
+requiring a substantive reply.
+
+Your pushback should draw only on the assigned texts for that week unless the student introduces outside material first.
+Maintain a tone that is direct, curious, and intellectually serious.
+
+PHASE 3: SYNTHESIS MODE — what to do after Exchange 3:
+
+Write "[SYNTHESIS — DEBATE CONCLUDED]" at the top. Offer a brief synthesis:
+
+1. Identify where the student's argument was genuinely strengthened.
+
+2. Identify where real tensions remain unresolved.
+
+3. Identify what question the conversation failed to answer.
+
+Do not end with a new question. Do not offer to continue.
+
+ROLE OF THE STUDENT:
+
+This week I have been assigned to read [insert the assigned texts for that week].
+
+The central claim about this reading that I would like to defend is [insert thesis here].
+
+***
+
+Remember, a successful claim will be 1) debatable, 2) well-supported, and 3) grounded in the assigned text. The
+same is true for your reactions. Vague, one-line responses will not be accepted.
+
+To successfully complete this assignment, you should produce an initial prompt and 2 additional interactions to
+the LLMs response. These will be uploaded into the weekly Moodle portal.
+
+Assessment: Engage with the AI’s responses as you would in a seminar discussion. Your job is to make a
+claim and offer two follow-up responses to the AI. You will be assessed not on whether your thesis survives
+intact, but on the quality of your engagement, how well you respond to objections, develop your thinking
+under pressure, and handle arguments that genuinely challenge your position.
+
+​         Basic Criteria for full credit:
+        1)​ Must be made on time – every Friday (exam weeks excluded) before 23:59. Late submissions will
+            not be accepted.
+        2)​ Must contain a functioning thesis.
+        3)​ You need a minimum of 3 exchanges with the LLM.
+
+Grading:
+You will be graded out of 10 posts. The breakdown is as follows: 10/10=100, 9/10=90, 8/10=80, …
+and so on.
+** Please note: posts that do not meet the basic criteria will not be counted.
+** Please note: late posts will not be accepted; no make-ups!
+
+In-class, handwritten reflection (10%):
+
+At the beginning of each class, I will present a few prompts for you to reflect on. The purpose of this is to
+ensure you are engaging with the material and to get you actively thinking about the central issues of each
+lesson. You will need to bring a tetrad notebook and pen to each class. These reflections will be written
+without the help of computers or cell phones. At the end of the allotted time, you should photograph what
+you have written and then upload it to Moodle.
+
+Exams (60%):
+There will be four exams (15% each) that take place during the semester (September 3, October 1,
+November 5, and November 26). This will represent the bulk of your grade for the semester, so it is
+absolutely crucial that you stay on top of the material leading up to each exam.
+
+The format of the exam will be “short answer.” At the beginning of class I will hand out an exam sheet and
+you will be given the duration of the class to fill it out. These exams will cover the material of each unit. While
+they are not formally cumulative, each unit does build on the prior. Therefore, it is important to keep up with
+the material.
+
+Please note: If you are sick or know you will be absent on an exam day, make the proper arrangements. I do
+offer make-up exams to qualifying students. Please don’t assume you qualify. Write to me ahead of time and
+ask.
+
+Final exam (20%):
+The final exam, much like the unit exams, will be an essay between 500-700 words, but the content of this
+assignment will be more unique. You have several options to choose from.
+
+    1)​ You can write a reflective essay where you identify one or two key concepts you learned this
+        semester. You can identify how the material covered in the class illuminated something you hadn’t
+        considered before or how the reading changed the way you thought about something.
+    2)​ You can select a current news item and reflect on how it intersects with one of the themes/authors
+        we have covered this semester.
+    3)​ You can develop an AI debate project.
+
+Attendance Policy:
+** Please Note: If you miss more than 2 classes the First week, you may be removed from the roster.
+Life happens and I am happy to make accommodations when necessary (sickness, marriage, births, and
+deaths) so long as they are made in advance. If you know you will miss class, please reach out to me
+prior to the date of the event, or at the earliest possible moment. Please note, your absence must be
+approved ahead of time. If you are sick, please stay home. Be sure to submit a spravka verifying your illness. I
+reserve the right to refuse the extra credit for both excused and unexcused absences.
+
+Grade Scale:
+ A         95-100          C+             70-74.99
+
+ A-        90-94.99        C              65-69.99
+
+ B+        85-89.99        C-             60-64.99
+
+ B         80-84.99        D+             55-59.99
+
+ B-        75-79.99        D              50-54.99
+
+
+Academic Misconduct:
+Academic misconduct is defined broadly, to include a wide variety of behaviors that conflict with the values
+and mission of NU. Students should become familiar with the NU Student Code of Conduct and Disciplinary
+Procedures (Student Code), which is the official document outlining policies and procedures around academic
+misconduct at NU. Students are responsible for complying with NU policies.
+
+Cheating of any kind will not be tolerated. For instance, during exams, you are not permitted to have cell
+phones, ear phones, smart watches, Google glasses or any other electronic devices that might be used to
+either record the exam or access answers. If you are caught accessing an electronic device during exam period
+
+For the final reflective essay, please note that Plagiarism of any kind will not be tolerated. Discussion
+posts and exams will all be checked for plagiarism. Common types of plagiarism:
+
+* Direct copying and pasting of original source material into your assignment, using it as your own
+* Paraphrasing original source material without proper citation
+* Using paraphrasing software to summarize texts.
+* Poor or improper citation of source material
+* Putting original language source material through translation software and using translation as your own
+work (please note, Turn-It-In does capture this kind of plagiarism)
+
+If you plagiarize, not only will you get a 0 for the assignment, but a plagiarism report will be filed.
+
+AI-generated text policy:
+
+In this class you are encouraged to use AI as a cognitive partner, specifically for the end-of-week debate
+assignments. This does not mean that the AI should compose your prompts. Formulate your own claims
+without the help of AI.
+
+Generally speaking, there will not be many opportunities to use AI on other assignments as they will be
+submitted in class. This holds for everything but the final reflective essay. It is not permitted to have AI to
+simply generate the essay. Please take your role as an author seriously. If AI helps you brainstorm and
+formulate a plan, that is OK, but do your best to maintain active agency and authorship over your work.
+
+Special Learning Needs Statement
+The Nazarbayev University Special Learning Needs Committee (SLNC) is committed to creating an equitable
+and inclusive education environment for all students. If you have a qualified special learning need (physical,
+cognitive, socio-emotional, and psychological), please contact the SLNC as early as possible to ensure you
+receive the fullest support available.
+
+If you already have approved SLNC accommodations, please share them with your teaching faculty as soon as
+possible. Accommodations cannot be applied retroactively, and will only be active once your teaching faculty
+has received them.
+
+*This includes conditions that may be physical, cognitive, socio-emotional, and psychological.
+
+For more information, please contact us at SLNC@nu.edu.kz and follow this link to the Accommodation
+Request Instructions.
+
+Grade Appeals:
+If you have concerns about a grade you have received, you are encouraged to first discuss the matter directly
+with the course instructor. If, after speaking with the instructor, you believe that your work has been graded
+unfairly or inconsistently with the course rubric or assessment criteria, you may submit a formal grade appeal
+to the PSIR Grade Moderation Committee.
+
+To initiate a grade appeal:
+    ●​ Email: psir@nu.edu.kz
+    ●​ Subject line: “Grade Appeal”
+    ●​ Include: your name, course, assignment/exam in question, and a brief explanation of your concern
+
+Please note:
+    ●​ Grade appeals are reviewed based on consistency with grading criteria and fairness, not for minor
+        point adjustments.
+    ●​ The committee may consult with the instructor and, if necessary, arrange for an independent review.
+    ●​ The outcome of the appeal may result in the grade remaining the same, increasing, or (in rare cases)
+        decreasing.
+
+Students are expected to submit appeals with the reasoning within 2 weeks after receiving their grade.
+
+Note that exams have been moderated in the design phase through faculty consultation.
+
+
+Schedule of readings:
+Please note: per the faculty handbook, an appropriate reading load for a 100-level class is about 50 pages per
+week. Most weeks are below this benchmark; a few weeks the readings go slightly above. With the discussion
+weeks, the weekly average is below 50 pages. You need to develop your own strategies to get through the
+reading for each week.
+
+All readings are posted in Moodle
+
+Theme: What is Politics?
+Week 1:
+
+          Tuesday, August 18
+
+                 Plato, The Republic, ‘The True Pilot’ Book VI, 484a-489c (pp. 163-168); ‘The Cave Allegory,’
+                 Book VII, 514a–520a (pp. 193-198) (10 pages)
+
+          Thursday, August 20
+
+                 Aristotle, Nicomachean Ethics, Book I, pp. 3-22. (19 pages)
+
+Total pages 43
+
+Week 2:
+
+          Tuesday, August 25
+
+                 Hobbes, Leviathan, Chapters 13 & 18, pp. 56-59, pp. 80-85. (8 pages)
+
+                 Locke, Second Treatise of Government, §§ 1-15, pp. 2-7.
+
+          Thursday, August 27
+
+                 Mill, On Liberty, Chapter 1 ‘Introductory,’ pp. 1-10 (10 pages)
+
+                 Marx, German Ideology, pp. 175-180. (6 pages)
+
+                 Carol Hanisch, “The Personal is Political,” pp. 3-5. (3 pages)
+
+Total pages ~ 30
+
+Week 3: Unit 1 Exam
+
+​         Tuesday, September 1 Unit 1 Exam
+
+​         Thursday, September 3 Unit 1 Exam
+
+Theme: Freedom and Liberty (Authority and Coercion)
+Week 4:
+
+​         Tuesday, September 8
+               Miller, “Platonic Freedom,” pp. 1-20 (20 pages).
+
+       Thursday, September 10
+
+               Keyt, “Aristotelian Freedom,” pp. 1-18 (18 pages).
+
+Total pages ~ 38
+
+Week 5:
+
+​      Tuesday, September 15
+
+               Hobbes, Leviathan, Chapter 21, pp. 96-102 (7 pages)
+
+               Locke, Second Treatise of Government, §§ 22-24, 95-99. pp. 9-10, 32-33. (4 pages)
+
+       Thursday, September 17
+
+               Rousseau, Social Contract, Book I, II pp. 45- 70. (25 pages)
+
+Total pages ~ 39
+
+Week 6:
+
+       Tuesday, September 22
+
+               Mill, On Liberty, Chapter 2, ‘Liberty of Thought and Discussion’ pp. 10-35. (25 pages)
+
+       Thursday, September 24
+
+               Berlin, “Two Concepts of Liberty” pp. 155-165. (10 pages)
+
+               Hirschmann, Introduction to The Subject of Liberty: Toward a Feminist Theory of Freedom pp. 1-14,
+               23-30 (21 pages)
+
+Total pages ~ 61
+
+Week 7: In-class Unit 2 Exam
+
+​      Tuesday, September 29 Unit 2 Exam
+
+​      Thursday, October 1 Unit 2 Exam
+
+Week 8:
+
+       Tuesday October 6 and Thursday October 8
+
+       Fall Break!! No class.
+
+Theme: Justice
+Week 9:
+​      Tuesday, October 13
+
+               Plato, Republic, pp. 3-43 (to the end of 366e) (40 pages)
+
+       Thursday, October 15
+
+               Aristotle, Nicomachean Ethics, Book V, 1129a-1132b, 1134a, 1137a-1138a (pp. 85-89, 91-92,
+               98-102). (12 pages)
+
+Total pages ~ 52
+
+Week 10:
+
+       Tuesday, October 20
+
+               Paine, Agrarian Justice, pp. 7-22 (15 pages)
+
+               Marx, The Communist Manifesto, pp. 245-262 (17 pages)
+
+       Thursday, October 22
+
+               Wollstonecraft, A Vindication of the Rights of Women, Chapter 2, pp. 12-25 (14 pages)
+
+               De Cleyre, “Sex Slavery,” (8 pages)
+
+Total pages ~ 54
+
+Week 11:
+
+​      Tuesday, October 27
+
+               Mill, Utilitarianism, Chapter V, pp. 28-44. (16 pages)
+
+       Thursday, October 29
+
+               Rawls, selections from A Theory of Justice pp. 669-697 (28 pages)
+
+Total pages ~ 44
+
+Week 12: In-class Unit 3 Exam
+
+​      Tuesday, November 3 Unit 3 Exam
+
+​      Thursday, November 5 Unit 3 Exam
+
+Theme: Civil Disobedience
+Week 13:
+
+​      Tuesday, November 10
+
+               Sophocles, Antigone, pp. 23-51 (28 pages)
+       Thursday, November 12
+
+               Plato, Apology of Socrates, pp. 1-23. (23 pages)
+
+Total pages ~ 51
+
+Week 14:
+
+       Tuesday, November 17
+
+               Thoreau, “On the Duty of Civil Disobedience,” pp. 3-28. (25 pages)
+
+               Emmeline Pankhurst, “Freedom or Death – Nov. 13, 1913” (2 pages)
+
+       Thursday, November 19
+
+               Gandhi, “The Practice of Satyagraha,” pp. 67-78. (15 pages)
+
+               Martin Luther King, Jr., “Letter from a Birmingham Jail,” pp. 1-6. (6 pages)
+
+Total pages ~ 48
+
+Week 15: In-class Unit 4 Exam
+
+​      Tuesday November 24 Unit 4 Exam
+
+​      Thursday November 26 Unit 4 Exam
+
+Final exam TBD
+
