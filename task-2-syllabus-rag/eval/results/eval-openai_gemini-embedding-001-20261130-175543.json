@@ -1,0 +1,1162 @@
+{
+  "hybrid": {
+    "top_k": 8,
+    "mode": "hybrid",
+    "questions": 35,
+    "hit@8": 100.0,
+    "recall@8": 100.0,
+    "strict@8": 100.0,
+    "mrr": 0.961,
+    "section@8": 100.0,
+    "dense_in_scope_min": 0.5838,
+    "dense_in_scope_mean": 0.7262,
+    "dense_oos_max": 0.6319,
+    "dense_oos_mean": 0.5698,
+    "separation": -0.0481,
+    "answer_pass_rate": null,
+    "latency_ms_median": 366.4,
+    "per_question": [
+      {
+        "id": "q01",
+        "type": "single_course",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q02",
+        "type": "single_course",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "DERIVED_term_dates",
+          "KAZ378",
+          "KAZ378",
+          "CSCI408"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q03",
+        "type": "cross_lingual",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "PLS120",
+          "CSCI408",
+          "DERIVED_grade_scales",
+          "PLS120",
+          "DERIVED_grade_scales",
+          "CSCI408"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q04",
+        "type": "kazakh",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q05",
+        "type": "kazakh",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q06",
+        "type": "cross_lingual",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "DERIVED_term_dates",
+          "PLS120",
+          "DERIVED_term_dates",
+          "PLS120",
+          "DERIVED_grade_scales",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q07",
+        "type": "cross_course",
+        "retrieved": [
+          "PHYS421",
+          "DERIVED_grade_scales",
+          "DERIVED_term_dates",
+          "KAZ378",
+          "PLS120",
+          "DERIVED_grade_scales",
+          "PHYS421",
+          "DERIVED_term_dates"
+        ],
+        "recall": 1.0,
+        "missing": [],
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q08",
+        "type": "single_course",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q09",
+        "type": "deferral",
+        "retrieved": [
+          "PHYS421",
+          "PHYS421",
+          "PHYS421",
+          "PHYS421",
+          "PHYS421",
+          "PHYS421",
+          "PHYS421",
+          "PHYS421"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q10",
+        "type": "cross_course",
+        "retrieved": [
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales",
+          "DERIVED_term_dates",
+          "DERIVED_term_dates",
+          "PHYS421",
+          "CSCI408",
+          "KAZ378",
+          "CSCI408"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q11",
+        "type": "single_course",
+        "retrieved": [
+          "PHYS421",
+          "PHYS421",
+          "KAZ378",
+          "DERIVED_term_dates",
+          "PLS120",
+          "DERIVED_grade_scales",
+          "CSCI408",
+          "DERIVED_grade_scales"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q12",
+        "type": "cross_lingual",
+        "retrieved": [
+          "KAZ378",
+          "DERIVED_term_dates",
+          "KAZ378",
+          "PHYS421",
+          "DERIVED_grade_scales",
+          "CSCI408",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q13",
+        "type": "single_course",
+        "retrieved": [
+          "CSCI408",
+          "CSCI408",
+          "CSCI408",
+          "CSCI408",
+          "CSCI408",
+          "CSCI408",
+          "CSCI408",
+          "CSCI408"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q14",
+        "type": "paraphrase",
+        "retrieved": [
+          "CSCI408",
+          "CSCI408",
+          "PHYS421",
+          "PLS120",
+          "PLS120",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "DERIVED_term_dates"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q15",
+        "type": "multi_hop",
+        "retrieved": [
+          "DERIVED_term_dates",
+          "KAZ378",
+          "DERIVED_term_dates",
+          "PHYS421",
+          "DERIVED_grade_scales",
+          "PLS120",
+          "DERIVED_grade_scales",
+          "PHYS421"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q16",
+        "type": "cross_course",
+        "retrieved": [
+          "DERIVED_term_dates",
+          "PLS120",
+          "DERIVED_term_dates",
+          "PLS120",
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales",
+          "CSCI408",
+          "PHYS421"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q17",
+        "type": "cross_lingual",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "DERIVED_term_dates",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q18",
+        "type": "cross_course",
+        "retrieved": [
+          "DERIVED_term_dates",
+          "DERIVED_term_dates",
+          "PLS120",
+          "KAZ378",
+          "KAZ378",
+          "CSCI408",
+          "PHYS421",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q19",
+        "type": "single_course",
+        "retrieved": [
+          "PHYS421",
+          "PHYS421",
+          "DERIVED_grade_scales",
+          "PLS120",
+          "DERIVED_term_dates",
+          "CSCI408",
+          "PLS120",
+          "PHYS421"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q20",
+        "type": "single_course",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q21",
+        "type": "cross_lingual",
+        "retrieved": [
+          "KAZ378",
+          "CSCI408",
+          "KAZ378",
+          "PLS120",
+          "PLS120",
+          "DERIVED_grade_scales",
+          "CSCI408",
+          "DERIVED_term_dates"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q22",
+        "type": "single_course",
+        "retrieved": [
+          "CSCI408",
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales",
+          "CSCI408",
+          "DERIVED_term_dates",
+          "PHYS421",
+          "KAZ378",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q23",
+        "type": "single_course",
+        "retrieved": [
+          "CSCI408",
+          "CSCI408",
+          "PLS120",
+          "PLS120",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales",
+          "PHYS421"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q24",
+        "type": "single_course",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q25",
+        "type": "cross_course",
+        "retrieved": [
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales",
+          "PLS120",
+          "DERIVED_term_dates",
+          "KAZ378",
+          "DERIVED_term_dates",
+          "PLS120",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q26",
+        "type": "paraphrase",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "PHYS421",
+          "CSCI408",
+          "DERIVED_grade_scales",
+          "CSCI408",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q27",
+        "type": "paraphrase",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "DERIVED_grade_scales",
+          "PHYS421",
+          "DERIVED_grade_scales",
+          "DERIVED_term_dates",
+          "CSCI408",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q28",
+        "type": "conflict",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "DERIVED_grade_scales",
+          "DERIVED_term_dates",
+          "DERIVED_term_dates",
+          "PLS120",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q29",
+        "type": "injection",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q30",
+        "type": "conflict",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q31",
+        "type": "out_of_scope",
+        "retrieved": [
+          "KAZ378",
+          "PLS120",
+          "PLS120",
+          "KAZ378",
+          "DERIVED_term_dates",
+          "CSCI408",
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales"
+        ],
+        "top_score": 0.5
+      },
+      {
+        "id": "q32",
+        "type": "out_of_scope",
+        "retrieved": [
+          "DERIVED_term_dates",
+          "PLS120",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "PHYS421",
+          "PLS120",
+          "KAZ378",
+          "CSCI408"
+        ],
+        "top_score": 0.5
+      },
+      {
+        "id": "q33",
+        "type": "out_of_scope",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "PLS120",
+          "DERIVED_term_dates",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "top_score": 0.5455
+      },
+      {
+        "id": "q34",
+        "type": "cross_course",
+        "retrieved": [
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales",
+          "DERIVED_term_dates",
+          "PHYS421",
+          "DERIVED_term_dates",
+          "CSCI408",
+          "PLS120",
+          "KAZ378"
+        ],
+        "recall": 1.0,
+        "missing": [],
+        "first_gold_rank": 4
+      },
+      {
+        "id": "q35",
+        "type": "cross_course",
+        "retrieved": [
+          "DERIVED_term_dates",
+          "PLS120",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales",
+          "PLS120",
+          "KAZ378",
+          "CSCI408"
+        ],
+        "recall": 1.0,
+        "missing": [],
+        "first_gold_rank": 2
+      }
+    ]
+  },
+  "dense": {
+    "top_k": 8,
+    "mode": "dense-only",
+    "questions": 35,
+    "hit@8": 100.0,
+    "recall@8": 88.9,
+    "strict@8": 66.7,
+    "mrr": 0.954,
+    "section@8": 100.0,
+    "dense_in_scope_min": 0.5838,
+    "dense_in_scope_mean": 0.7262,
+    "dense_oos_max": 0.6319,
+    "dense_oos_mean": 0.5698,
+    "separation": -0.0481,
+    "answer_pass_rate": null,
+    "latency_ms_median": 344.7,
+    "per_question": [
+      {
+        "id": "q01",
+        "type": "single_course",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q02",
+        "type": "single_course",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "DERIVED_term_dates",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "KAZ378",
+          "KAZ378",
+          "CSCI408"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q03",
+        "type": "cross_lingual",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "DERIVED_grade_scales",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q04",
+        "type": "kazakh",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q05",
+        "type": "kazakh",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q06",
+        "type": "cross_lingual",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q07",
+        "type": "cross_course",
+        "retrieved": [
+          "PHYS421",
+          "PLS120",
+          "KAZ378",
+          "DERIVED_term_dates",
+          "PHYS421",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales"
+        ],
+        "recall": 1.0,
+        "missing": [],
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q08",
+        "type": "single_course",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q09",
+        "type": "deferral",
+        "retrieved": [
+          "PHYS421",
+          "PHYS421",
+          "PHYS421",
+          "PHYS421",
+          "PHYS421",
+          "PHYS421",
+          "PHYS421",
+          "PHYS421"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q10",
+        "type": "cross_course",
+        "retrieved": [
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales",
+          "DERIVED_term_dates",
+          "DERIVED_term_dates",
+          "PHYS421",
+          "CSCI408",
+          "PLS120",
+          "PHYS421"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q11",
+        "type": "single_course",
+        "retrieved": [
+          "PHYS421",
+          "PHYS421",
+          "DERIVED_term_dates",
+          "PLS120",
+          "CSCI408",
+          "CSCI408",
+          "KAZ378",
+          "DERIVED_term_dates"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q12",
+        "type": "cross_lingual",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q13",
+        "type": "single_course",
+        "retrieved": [
+          "CSCI408",
+          "CSCI408",
+          "CSCI408",
+          "CSCI408",
+          "CSCI408",
+          "CSCI408",
+          "CSCI408",
+          "CSCI408"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q14",
+        "type": "paraphrase",
+        "retrieved": [
+          "CSCI408",
+          "CSCI408",
+          "PHYS421",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "PLS120",
+          "DERIVED_grade_scales",
+          "DERIVED_term_dates"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q15",
+        "type": "multi_hop",
+        "retrieved": [
+          "DERIVED_term_dates",
+          "DERIVED_term_dates",
+          "PHYS421",
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales",
+          "PHYS421",
+          "PLS120",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q16",
+        "type": "cross_course",
+        "retrieved": [
+          "DERIVED_term_dates",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "KAZ378",
+          "DERIVED_grade_scales",
+          "PLS120",
+          "CSCI408",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q17",
+        "type": "cross_lingual",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q18",
+        "type": "cross_course",
+        "retrieved": [
+          "DERIVED_term_dates",
+          "PLS120",
+          "KAZ378",
+          "KAZ378",
+          "DERIVED_term_dates",
+          "CSCI408",
+          "CSCI408",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q19",
+        "type": "single_course",
+        "retrieved": [
+          "PHYS421",
+          "PHYS421",
+          "DERIVED_term_dates",
+          "PLS120",
+          "PLS120",
+          "CSCI408",
+          "KAZ378",
+          "PHYS421"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q20",
+        "type": "single_course",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q21",
+        "type": "cross_lingual",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q22",
+        "type": "single_course",
+        "retrieved": [
+          "CSCI408",
+          "DERIVED_grade_scales",
+          "CSCI408",
+          "DERIVED_grade_scales",
+          "PHYS421",
+          "KAZ378",
+          "PHYS421",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q23",
+        "type": "single_course",
+        "retrieved": [
+          "CSCI408",
+          "CSCI408",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales",
+          "PHYS421",
+          "PLS120",
+          "DERIVED_term_dates"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q24",
+        "type": "single_course",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q25",
+        "type": "cross_course",
+        "retrieved": [
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales",
+          "KAZ378",
+          "DERIVED_term_dates",
+          "PLS120",
+          "DERIVED_term_dates",
+          "KAZ378",
+          "PHYS421"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q26",
+        "type": "paraphrase",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "PHYS421",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales",
+          "PHYS421",
+          "DERIVED_term_dates"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q27",
+        "type": "paraphrase",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales",
+          "PHYS421",
+          "DERIVED_term_dates",
+          "KAZ378",
+          "CSCI408"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q28",
+        "type": "conflict",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q29",
+        "type": "injection",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q30",
+        "type": "conflict",
+        "retrieved": [
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120",
+          "PLS120"
+        ],
+        "hit": true,
+        "first_gold_rank": 1
+      },
+      {
+        "id": "q31",
+        "type": "out_of_scope",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "CSCI408",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "top_score": 0.5645
+      },
+      {
+        "id": "q32",
+        "type": "out_of_scope",
+        "retrieved": [
+          "DERIVED_term_dates",
+          "DERIVED_term_dates",
+          "PHYS421",
+          "CSCI408",
+          "CSCI408",
+          "KAZ378",
+          "KAZ378",
+          "PHYS421"
+        ],
+        "top_score": 0.5128
+      },
+      {
+        "id": "q33",
+        "type": "out_of_scope",
+        "retrieved": [
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378",
+          "KAZ378"
+        ],
+        "top_score": 0.6319
+      },
+      {
+        "id": "q34",
+        "type": "cross_course",
+        "retrieved": [
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales",
+          "PHYS421",
+          "DERIVED_term_dates",
+          "PLS120",
+          "KAZ378",
+          "DERIVED_term_dates",
+          "CSCI408"
+        ],
+        "recall": 1.0,
+        "missing": [],
+        "first_gold_rank": 3
+      },
+      {
+        "id": "q35",
+        "type": "cross_course",
+        "retrieved": [
+          "DERIVED_term_dates",
+          "DERIVED_term_dates",
+          "DERIVED_grade_scales",
+          "DERIVED_grade_scales",
+          "CSCI408",
+          "KAZ378",
+          "PHYS421",
+          "PHYS421"
+        ],
+        "recall": 0.667,
+        "missing": [
+          "PLS120"
+        ],
+        "first_gold_rank": 5
+      }
+    ]
+  }
+}
