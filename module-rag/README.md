@@ -7,8 +7,6 @@ original and in English translation.
 
 - **[PROJECT.md](PROJECT.md)** — full write-up: idea, design, dataset, measurements, limitations
 - **[docs/GRADING.md](docs/GRADING.md)** — each assignment requirement mapped to its artifact and the command that proves it
-- **[docs/DEMO.md](docs/DEMO.md)** — captured transcripts of a real run, no installation needed
-- **[docs/VIDEO.md](docs/VIDEO.md)** — timed shot list for the demonstration video
 
 ## Quick start
 
@@ -66,6 +64,9 @@ created at a fixed vector size.
 
 ## Commands
 
+`make` shortcuts (on Windows without `make`, run the `python -m ...` commands
+from the quick start directly):
+
 | command | what it does |
 |---|---|
 | `make up` / `make down` | start / stop the Qdrant container |
@@ -78,14 +79,6 @@ created at a fixed vector size.
 | `make injection-demo` | prompt-injection before/after comparison |
 | `make reset` | drop the local index and generated markdown |
 | `make test` | run the test suite (35 tests) |
-
-Set up the repository history with one commit per assignment step:
-
-```bash
-git config --global user.name "Your Name"
-git config --global user.email "you@example.com"
-bash scripts/init_git.sh
-```
 
 `cli ask` flags worth knowing: `--no-rag` (same model, no context), `--unfenced`
 (disable injection defence), `--dense-only`, `--course CSCI\ 408`, `--top-k N`.
@@ -102,5 +95,5 @@ syllabus_rag/       config, chunking, embeddings, vectordb, retrieval, llm, rag,
 scripts/            convert_sources, verify_dataset, injection_demo, init_git
 eval/               evaluate.py + saved results
 tests/              35 unit and integration tests
-docs/               GRADING.md, DEMO.md, VIDEO.md
+docs/               GRADING.md (requirement-to-artifact map)
 ```

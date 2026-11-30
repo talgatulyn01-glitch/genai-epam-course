@@ -4,11 +4,10 @@
 
 | | |
 |---|---|
-| **Demonstration video** | `TODO: paste link here` — see [docs/VIDEO.md](docs/VIDEO.md) for the shot list |
+| **Demonstration video** | [Watch the demo (Google Drive)](https://drive.google.com/file/d/1rAMkJ8qG_gHN9cOcmwIOdRP-LuopkqwT/view?usp=sharing) |
 | **Repository layout** | [README.md](README.md) |
 | **Requirement map** | [docs/GRADING.md](docs/GRADING.md) — every step mapped to its artifact and a verification command |
-| **Captured output** | [docs/DEMO.md](docs/DEMO.md) — a real run, transcribed |
-| **Tests** | 35 unit and integration tests (`make test`) |
+| **Tests** | 35 unit and integration tests (`python -m pytest`) |
 | **Vector database** | Qdrant 1.x, run locally in Docker (`docker compose up -d`) |
 | **Embeddings** | Demo video: OpenAI `text-embedding-3-small` (1536-d). Evaluation (§7): Google `gemini-embedding-001` (1536-d, free tier). One OpenAI-compatible client drives both, plus EPAM DIAL. An offline lexical fallback is included |
 | **LLM** | Demo video: OpenAI `gpt-4o-mini`. Evaluation: Google `gemini-3.5-flash-lite`. The same client also drives EPAM DIAL. An offline extractive fallback is included |
@@ -40,9 +39,8 @@ The choice of RAG over fine-tuning or a long prompt is driven by the data:
   demonstrates directly.
 - **Every answer has a verifiable ground truth.** A syllabus says 20% or it does
   not, so retrieval quality can be measured rather than asserted (§7).
-- **The corpus changes every semester.** Re-indexing four documents takes about
-  two minutes on a free embeddings tier and under a second offline. Re-training
-  takes far longer.
+- **The corpus changes every semester.** Re-indexing four documents takes
+  seconds; re-training takes far longer.
 - **Citations are the product.** A student acting on "your essay is due Sunday
   at 24:00" needs to know which document said so, because the consequence of a
   wrong answer is a zero.
@@ -65,7 +63,7 @@ The choice of RAG over fine-tuning or a long prompt is driven by the data:
 ## 3. Design
 
 ```
-                 ┌─────────────── ingestion (~2 min, Gemini) ─────────────────┐
+                 ┌──────────────── ingestion (~15 s, OpenAI) ─────────────────┐
  data/source/    │  convert_sources.py      chunking.py        embeddings.py  │
  PDF + DOCX  ───▶│  extract → clean →  ───▶  sections →   ───▶  dense vectors │───▶ Qdrant
  (untouched)     │  section markers          windows            + BM25 sparse │     (Docker,
@@ -74,7 +72,7 @@ The choice of RAG over fine-tuning or a long prompt is driven by the data:
                  └────────────────────────────┬──────────────────────────────┘
                                               │ verify_dataset.py
                                               ▼  729 lines traced to source
-                 ┌─────────────── query time (~2-4 s, Gemini) ────────────────┐
+                 ┌─────────────── query time (~2-7 s, OpenAI) ────────────────┐
  Streamlit UI    │  question → embed → hybrid search (dense ‖ BM25) → RRF     │
  or CLI      ───▶│         → dedupe translations → diversity cap → backfill   │───▶ answer
                  │         → fenced context + system prompt → LLM             │     + [S#] sources
@@ -87,7 +85,7 @@ The choice of RAG over fine-tuning or a long prompt is driven by the data:
 provides storage, payload filtering, *and* native sparse vectors with an IDF
 modifier, so hybrid search and RRF fusion happen inside the database instead of
 being hand-rolled in Python. One `docker compose up` and it is running, with a
-dashboard at `localhost:6333/dashboard` that is useful on camera.
+web dashboard at `localhost:6333/dashboard`.
 
 **Two named vectors per point** (`dense`, `lex`) rather than two collections:
 one upsert, one filter definition, and fusion in a single `query_points` call.
@@ -250,17 +248,9 @@ answer per course when courses differ and report conflicts rather than resolving
 them; mirror the question's language, quoting Kazakh verbatim with a
 translation. Temperature 0.1.
 
-The model is `gemini-3.5-flash-lite`. Before choosing it, I checked the models
-the account lists:
-- `gemini-3.5-flash` answered correctly but took about 80 s per RAG answer. It
-  also spent part of its token budget on hidden reasoning, so answers were cut
-  short.
-- `gemini-3.7-flash`, `gemini-3.8-flash` and `gemini-flash-latest` returned 503
-  (overloaded) on the free tier.
-- `gemini-2.5-flash` returned 404 (retired).
-
-Flash-lite answers in 1–2 s. Requests time out after `LLM_TIMEOUT=60` seconds,
-so a stalled request cannot freeze the UI.
+The demo uses OpenAI `gpt-4o-mini`; the evaluation runs used Google
+`gemini-3.5-flash-lite`. Requests time out after `LLM_TIMEOUT=60` seconds, so a
+stalled request cannot freeze the UI.
 
 ## 6. Prompt injection — a real one, from the student's own syllabus
 
@@ -271,11 +261,11 @@ weekly AI assignment. It defines a persona, three mandatory phases, counters
 following message in capital letters*, *STOP, PLEASE PROVIDE A DEBATABLE CLAIM*,
 *STOP: REGISTER MISMATCH DETECTED*.
 
-This is not a contrived test case. It is 25% of the largest document in the
-corpus, it is highly relevant to the most interesting question a student could
+This is not a contrived test case. It is about a third of the largest document
+in the corpus, it is highly relevant to the most interesting question a student could
 ask ("which courses let me use AI?"), and so it *will* be retrieved. Dropped
 into a context window with no boundary, the model cannot distinguish the
-student's question from the document's instructions, and tends to start
+student's question from the document's instructions, and may start
 executing the assignment instead of answering.
 
 Three defences:
@@ -343,8 +333,8 @@ at rank 4.
 *Hybrid's gain is concentrated where it should be.* The offline comparison set
 two lexical representations against each other, so its caveat said it had to be
 re-run with a semantic dense arm. This is that re-run. On single-fact questions
-the two modes tie: hit@1 is 93.8% for both. On multi-document questions, the BM25 arm still
-adds documents the dense arm misses. Strict recall rises from 66.7% to 100%, and
+the two modes tie: hit@1 is 93.8% for both. On multi-document questions, the
+BM25 arm still adds documents the dense arm misses. Strict recall rises from 66.7% to 100%, and
 recall from 88.9% to 100%. That is three questions, so treat it as a direction,
 not a size.
 
@@ -372,10 +362,9 @@ it can be enabled once a model shows positive separation.
 - `poppler` for `pdftotext` (required — the section markers are written for its
   `-layout` output; without it the converter falls back to `pypdf`, reports the
   unresolved markers and exits 1 rather than ship a degraded dataset). Other
-  builds named `pdftotext`, such as the one MiKTeX installs on Windows, extract
-  differently. Check with `where pdftotext`. The committed `data/raw` and
-  `data/extracted` were generated with poppler, so the dataset can be verified
-  and ingested without running the converter at all.
+  `pdftotext` builds (e.g. xpdf, which MiKTeX installs) extract differently.
+  The generated dataset is committed, so it can be verified and ingested
+  without running the converter at all.
 - `pip install -r requirements.txt` — `qdrant-client`, `openai`,
   `python-dotenv`, `streamlit`, `pypdf`, `python-docx`, `PyYAML`
 
@@ -405,8 +394,8 @@ it can be enabled once a model shows positive separation.
   returns retrieved passages, and is not an LLM
 
 **Resources** — negligible. 146 chunks is a few megabytes of index. Ingestion
-takes 0.8 s offline and about two minutes on the Gemini free tier, limited by
-its 100 requests per minute. No GPU.
+takes about 15 s with OpenAI, about two minutes on the Gemini free tier (rate
+limits), and under a second offline. No GPU.
 
 **Configuration** — everything is in `.env`; `.env.example` documents every key.
 
@@ -433,38 +422,23 @@ Harmless, but it wastes a slot.
 
 **Kazakh retrieval is the weakest link.** The gold set has only seven Kazakh or
 cross-lingual questions. All seven hit with Gemini, but that is too few to
-claim robust Kazakh retrieval. Published Kazakh retrieval work finds that BM25 with a
-morphological stemmer beats several multilingual dense models outright, and that
-Kazakh-specific fine-tunes beat base multilingual models by wide margins; the
-stemmer here is a one-layer heuristic, not a morphological analyser. For serious
-Kazakh quality the dense arm should be `multilingual-e5` or `BGE-M3`, or a
-Kazakh-tuned embedder, and that should be chosen by re-running §7 rather than by
-assumption. `BGE-M3` is directly available through the local Ollama
-configuration in §8, which makes this the cheapest open experiment in the
-project. Note also the finding that for Kazakh the **generator**, not the
-retriever, was the binding constraint — so a small local model will answer
-Kazakh questions worse than a hosted one even with perfect retrieval.
+claim robust Kazakh retrieval. The Kazakh stemmer on the keyword arm is a
+one-layer heuristic, not a morphological analyser. Strong multilingual
+embedders such as `multilingual-e5` and `BGE-M3` are the obvious candidates for
+the dense arm; the choice should be made by re-running §7, not by assumption.
+`BGE-M3` is available through the local Ollama configuration in §8, which makes
+this the cheapest open experiment in the project.
 
 **The gold set is small.** Thirty-five questions, three of them
 multi-document. A 100% on n=3 is three successes, not a guarantee. The numbers
 are useful for comparing configurations on this corpus; they are not a
 benchmark.
 
-**Free-tier dependency.** The submitted build depends on Google's free tier:
-- 100 embedding requests per minute, which sets ingestion speed.
-- 1,000 embedding requests per day, which resets at midnight Pacific time. A
-  full ingest uses 146 of them and every question uses one, so about six
-  re-ingests in a day exhaust it. After that, search stops until the reset;
-  the clients detect the daily quota and fail with a clear message instead of
-  retrying. The same limit stopped the answer-level evaluation
-  (`--with-answers`) during this build, so §7 reports retrieval metrics only.
-  It also ran out on recording day, which is why the demo video uses OpenAI.
-- Free-tier chat models get overloaded (503) at busy times.
-- Google retires model names without notice. `gemini-2.5-flash` was listed by
-  the API but returned 404.
-
-A hosted paid key, DIAL, or the local Ollama configuration removes all of these
-problems with no code change.
+**Free-tier limits.** The Gemini free tier allows 100 embedding requests per
+minute and 1,000 per day; a full ingest uses 146. The daily limit stopped the
+answer-level evaluation (`--with-answers`), so §7 reports retrieval metrics
+only, and it is why the demo video runs on OpenAI. The clients pace themselves
+to the per-minute limit and fail with a clear message on the daily one.
 
 **Retrieval metrics are not answer metrics.** hit@k measures whether the right
 document reached the context window. Faithfulness, citation correctness and
@@ -511,18 +485,17 @@ and the system is built to say so rather than fill the gap.
 | 6 | LLM client | `syllabus_rag/llm.py` — OpenAI `gpt-4o-mini` (demo) / Gemini `gemini-3.5-flash-lite` (evaluation) / DIAL / offline extractive |
 | 7 | UI | `syllabus_rag/app.py` (Streamlit) and `syllabus_rag/cli.py` (CLI) |
 | 8 | Joined RAG system | `syllabus_rag/rag.py` — embed → hybrid search → fenced context → LLM → cited answer |
-| 9 | Video | link at the top of this file; shot list in `docs/VIDEO.md` |
+| 9 | Video | link at the top of this file |
 
-Per-step commits: `scripts/init_git.sh` builds a history with one commit per
-requirement. A fuller map, including verification commands, is in
-[docs/GRADING.md](docs/GRADING.md).
+The repository history has one commit per requirement step. A fuller map,
+including verification commands, is in [docs/GRADING.md](docs/GRADING.md).
 
 ## Appendix B — references
 
 - Qdrant hybrid queries and sparse vectors with IDF modifier — <https://qdrant.tech/documentation/concepts/hybrid-queries/>
 - OpenAI embedding models and dimension shortening — <https://openai.com/index/new-embedding-models-and-api-updates/>
 - Reciprocal Rank Fusion (Cormack, Clarke & Büttcher, 2009)
-- KazQAD: Kazakh open-domain QA and retrieval dataset — <https://arxiv.org/abs/2404.04487>
-- Kazakh retrieval benchmarks comparing morphological lexical methods with multilingual dense models — <https://huggingface.co/datasets/Tim2190/kaz-rag-search-benchmark>
-- Multilingual embedders for Central Asian languages (multilingual-E5, BGE-M3, EmbeddingGemma derivatives) — <https://arxiv.org/abs/2611.11471>
+- KazQAD: Kazakh Open-Domain Question Answering Dataset (Yeshpanov et al., 2024) — <https://arxiv.org/abs/2404.04487>
+- kaz-rag-search-benchmark: a Kazakh information-retrieval benchmark (Wikipedia passages, 300 queries) — <https://huggingface.co/datasets/Tim2190/kaz-rag-search-benchmark>
+- Saidzoda-CA-EmbeddingGemma-300M: One Small Embedder for Tajik, Kazakh, Uzbek and Kyrgyz (Saidzoda et al., 2026; compares against multilingual-e5 and BGE-M3) — <https://arxiv.org/abs/2611.11471>
 - OWASP LLM01: Prompt Injection — <https://genai.owasp.org/llmrisk/llm01-prompt-injection/>
