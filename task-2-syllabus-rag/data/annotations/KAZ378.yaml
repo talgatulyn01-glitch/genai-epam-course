@@ -1,0 +1,97 @@
+doc_id: KAZ378
+source_file: KAZ378_kazakh_cinema_fall2026.docx
+title: "KAZ 378 «Қазақ киносы» курсының силлабусы - 2026-2027 күзгі семестр"
+course_code: KAZ 378
+course_name: "Қазақ киносы (Kazakh Cinema)"
+school: "School of Sciences and Humanities - Kazakh Language and Turkic Studies"
+term: Fall 2026
+language: kk
+doc_type: syllabus
+authority: canonical
+last_updated: 2026-08-18
+instructors:
+  - "Ассоц. проф. Молдияр Ергебеков <Moldiyar.yergebekov@nu.edu.kz>, офис 6.214"
+tags: [kazakh-cinema, kazakh-language, film-studies, moodle, turnitin, fall2026]
+
+sections:
+  - heading: "Курс туралы жалпы ақпарат және байланыс"
+    start: 'КУРСЫ\s+СИЛЛАБУСЫ'
+    section_type: staff_contact
+    aligns_with: "General course information and contacts"
+    tags: [contact, meeting-times, office-hours, room]
+  - heading: "Курс сипаттамасы"
+    start: 'КУРС СИПАТТАМАСЫ'
+    section_type: course_description
+    aligns_with: "Course description"
+  - heading: "Оқыту мақсаттары"
+    start: 'ОҚЫТУ МАҚСАТТАРЫ'
+    section_type: learning_outcomes
+    aligns_with: "Course aims and learning outcomes"
+  - heading: "Курстық бағалау жүйесі"
+    start: 'КУРСТЫ БАҒАЛАУ ЖҮЙЕСІ'
+    section_type: assessment
+    aligns_with: "Assessment system overview"
+    tags: [grading]
+  - heading: "Сабаққа қатысу және белсенділік (10%)"
+    start: 'Студенттердің сабаққа қатысуы және белсенділігі'
+    section_type: attendance_policy
+    aligns_with: "Attendance and participation (10%)"
+    tags: [attendance, penalty, three-absences, fail]
+  - heading: "Апталық жазбаша жұмыс - эссе (20%)"
+    start: 'Апталық жазбаша жұмыс'
+    section_type: assessment
+    aligns_with: "Weekly written work - essays (20%)"
+    tags: [essay, word-count, turnitin, deadline, grace-period, moodle]
+  - heading: "Апталық ағымдық бақылау - тест (10%)"
+    start: 'Апталық ағымдық бақылау'
+    section_type: assessment
+    aligns_with: "Weekly quizzes (10%)"
+    tags: [quiz, no-retake, five-questions]
+  - heading: "Аралық бақылау емтиханы (30%)"
+    start: 'Аралық бақылау емтиханы\s+\(30%\)'
+    section_type: assessment
+    aligns_with: "Midterm examination (30%)"
+    tags: [midterm, essay-format, two-hours]
+  - heading: "Қорытынды бақылау емтиханы (30%)"
+    start: 'Қорытынды бақылау емтиханы\s+\(30%\)'
+    section_type: assessment
+    aligns_with: "Final examination (30%)"
+    tags: [final-exam, essay-format]
+  - heading: "Студент білімін бағалау"
+    start: 'СТУДЕНТ БІЛІМІН БАҒАЛАУ'
+    section_type: assessment
+    aligns_with: "Grade determination"
+  - heading: "Академиялық саясат және студент міндеттері"
+    start: 'КУРСТЫҢ АКАДЕМИЯЛЫҚ САЯСАТЫ'
+    section_type: policy
+    aligns_with: "Academic policy and student obligations"
+    tags: [obligations, office-hours, makeup, twenty-percent-rule]
+  - heading: "Плагиат мәселесі"
+    start: '^Плагиат мәселесі'
+    section_type: integrity_policy
+    aligns_with: "Plagiarism"
+    tags: [plagiarism, citation, fabrication, ghostwriting, translation]
+  - heading: "Жасанды интеллектіні қолдану саясаты"
+    start: 'Жасанды интеллекті қолдану саясаты'
+    section_type: ai_policy
+    aligns_with: "Artificial intelligence policy"
+    tags: [ai-policy, citation-required, misconduct]
+  - heading: "Күнтізбелік-тақырыптық жоспар"
+    start: 'КҮНТІЗБЕЛІК-ТАҚЫРЫПТЫҚ ЖОСПАР'
+    section_type: schedule
+    aligns_with: "Calendar and topic plan"
+  - heading: "Әріптік бағалау шкаласы"
+    start: '^A \| 95-% - 100%'
+    section_type: assessment
+    aligns_with: "Letter grade scale"
+    tags: [grading, letter-grades, percentages]
+  - heading: "Апталық жоспар кестесі - тақырыптар, әдебиет, фильмдер"
+    start: '^Апта \| Тақырып атауы'
+    section_type: schedule
+    aligns_with: "Weekly plan - topics, readings, films"
+    tags: [weekly-plan, films, readings, youtube]
+    note: >-
+      The midterm row inside this table reads "21-Ақпан" (21 February), which
+      cannot be right for a Fall semester - it appears to be left over from the
+      spring version of the document. Kept verbatim; flagged in PROJECT.md as a
+      known source-data inconsistency.

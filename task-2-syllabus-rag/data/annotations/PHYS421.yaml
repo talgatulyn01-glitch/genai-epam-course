@@ -1,0 +1,91 @@
+doc_id: PHYS421
+source_file: PHYS421_parallel_computing_fall2026.pdf
+title: "PHYS 421 Parallel Computing - Course Specification, Fall 2026"
+course_code: PHYS 421
+course_name: Parallel Computing
+school: School of Sciences and Humanities - Physics
+term: Fall 2026
+language: en
+doc_type: course_specification
+authority: canonical
+last_updated: 2025-03-06
+instructors:
+  - "Sergiy Bubin (course leader) <sergiy.bubin@nu.edu.kz>, office 7e.333"
+  - "Bekdaulet Shukirgaliyev <bekdaulet.shukirgaliyev@nu.edu.kz>, office 7e.332"
+tags: [physics, elective, hpc, openmp, mpi, cuda, opencl, fall2026]
+
+drop_lines:
+  - '^COURSE SPECIFICATION FORM,?$'
+  - '^approved by the Academic Council'
+  - '^\d{1,2}$'
+  - '^SECTION [AB]: '
+  - '^Items in this [Ss]ection'
+  - '^Course Syllabus Template$'
+  - '^Details of teaching, learning and assessment$'
+  - '^The template can be adapted'
+  - '^appropriate, in conjunction with'
+
+sections:
+  - heading: "General course information"
+    start: '^1\.\s+General course information'
+    section_type: course_facts
+    tags: [credits, ects, prerequisites, course-code, elective]
+  - heading: "Course description"
+    start: '^2\.\s+Course description'
+    section_type: course_description
+  - heading: "Summative assessment methods"
+    start: '^3\.\s+Summative assessment methods'
+    section_type: assessment
+    tags: [term-paper]
+  - heading: "Course aims"
+    start: '^4\.\s+Course aims'
+    section_type: learning_outcomes
+  - heading: "Course learning outcomes"
+    start: '^5\.\s+Course learning outcomes'
+    section_type: learning_outcomes
+  - heading: "CLO to PLO mapping"
+    start: '^5\.2'
+    section_type: outcome_mapping
+    tags: [accreditation, ansac]
+  - heading: "Schedule, location and academic year"
+    start: '^6\.\s*Detailed course information'
+    section_type: schedule
+    tags: [class-times, room, recitation]
+  - heading: "Course leader and teaching staff"
+    start: '^7\.\s+Course leader'
+    section_type: staff_contact
+    tags: [contact, office]
+  - heading: "Course outline by week"
+    start: '^8\.\s+Course Outline'
+    section_type: schedule
+    tags: [weekly-plan, topics]
+  - heading: "Learning and teaching methods"
+    start: '^9\.\s+Learning and Teaching Methods'
+    section_type: teaching_methods
+  - heading: "Summative assessments and weights"
+    start: '^10\.\s+Summative Assessments'
+    section_type: assessment
+    tags: [grading, weights, quizzes, assignments]
+  - heading: "Grading scale"
+    start: '^11\.\s*Grading'
+    section_type: assessment
+    tags: [grading, letter-grades, nu-grading-policy]
+  - heading: "Learning resources and textbooks"
+    start: '^12\.\s*Learning resources'
+    section_type: readings
+    tags: [textbooks, github]
+  - heading: "Course expectations"
+    start: '^13\.\s*Course expectations'
+    section_type: expectations
+    tags: [participation, email]
+  - heading: "Academic integrity statement"
+    start: '^14\.\s*Academic Integrity Statement'
+    section_type: integrity_policy
+    tags: [plagiarism, student-code-of-conduct]
+  - heading: "Generative AI policy"
+    start: '^In this course you are welcome to use generative AI tools'
+    section_type: ai_policy
+    tags: [ai-policy, declaration, unrestricted]
+  - heading: "E-learning and approval record"
+    start: '^15\.\s*E-Learning'
+    section_type: admin

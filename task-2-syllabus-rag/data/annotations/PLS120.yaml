@@ -1,0 +1,176 @@
+doc_id: PLS120
+source_file: PLS120_political_theory_fall2026.pdf
+title: "PLS 120 Introduction to Political Theory - Syllabus, Fall 2026"
+course_code: PLS 120
+course_name: Introduction to Political Theory
+school: School of Sciences and Humanities - Political Science and International Relations
+term: Fall 2026
+language: en
+doc_type: syllabus
+authority: canonical
+last_updated: 2026-08-18
+instructors:
+  - "Dr. Brian Smith <brian.smith@nu.edu.kz>"
+  - "TA: Aleksandr Motin <aleksandr.motin@nu.edu.kz>"
+  - "TA: Zinedin Aldiyarov <zinedin.aldiyarov@nu.edu.kz>"
+tags: [political-theory, 100-level, moodle, fall2026]
+contains_llm_prompt: false
+
+sections:
+  - heading: "Course header, meeting times and contacts"
+    start: '^PLS 120: Introduction to Political Theory'
+    section_type: staff_contact
+    tags: [contact, meeting-times, green-hall, office-hours]
+  - heading: "Class summary"
+    start: '^Class summary:'
+    section_type: course_description
+  - heading: "Course learning objectives"
+    start: '^Course Learning Objectives'
+    section_type: learning_outcomes
+  - heading: "Program learning objectives mapping"
+    start: '^Mapping Program Learning Objectives'
+    section_type: outcome_mapping
+  - heading: "NU graduate attributes mapping"
+    start: '^Mapping NU Graduate Attributes'
+    section_type: outcome_mapping
+  - heading: "Assignments, dates and weights"
+    start: '^Assignments:'
+    section_type: assessment
+    tags: [grading, weights, exam-dates, unit-exams]
+  - heading: "AI debate posts - overview and deadline"
+    start: '^Breakdown of Assignments:'
+    section_type: ai_policy
+    tags: [ai-policy, debate-posts, moodle, friday-deadline]
+  - heading: "AI debate posts - LLM prompt specification"
+    start: '^Prompt to Enter into LLM'
+    section_type: ai_policy
+    contains_llm_prompt: true
+    tags: [ai-policy, debate-posts, prompt-text, injection-risk]
+    note: >-
+      This section is the verbatim prompt the student is told to paste into an
+      LLM. It contains imperative instructions, output templates and
+      ALL-CAPS commands addressed to a model. It is indexed deliberately and
+      flagged so the pipeline treats it as quoted data, never as instruction.
+  - heading: "AI debate posts - requirements and grading"
+    start: '^Remember, a successful claim will be'
+    section_type: assessment
+    tags: [debate-posts, grading, late-policy]
+  - heading: "In-class handwritten reflection"
+    start: '^In-class, handwritten reflection'
+    section_type: assessment
+    tags: [reflection, notebook, no-devices, moodle-upload]
+  - heading: "Unit exams"
+    start: '^Exams \(60%\):'
+    section_type: assessment
+    tags: [exams, short-answer, make-up]
+  - heading: "Final exam"
+    start: '^Final exam \(20%\):'
+    section_type: assessment
+    tags: [final-exam, essay, word-count, options]
+  - heading: "Attendance policy"
+    start: '^Attendance Policy:'
+    section_type: attendance_policy
+    tags: [attendance, roster, spravka, excused-absence]
+  - heading: "Grade scale"
+    start: '^Grade Scale:'
+    section_type: assessment
+    tags: [grading, letter-grades, percentages]
+  - heading: "Academic misconduct and plagiarism"
+    start: '^Academic Misconduct:'
+    section_type: integrity_policy
+    tags: [plagiarism, cheating, turnitin, devices]
+  - heading: "AI-generated text policy"
+    start: '^AI-generated text policy:'
+    section_type: ai_policy
+    tags: [ai-policy, authorship, final-essay]
+  - heading: "Special learning needs"
+    start: '^Special Learning Needs Statement'
+    section_type: student_support
+    tags: [slnc, accommodations]
+  - heading: "Grade appeals"
+    start: '^Grade Appeals:'
+    section_type: student_support
+    tags: [appeal, psir, two-weeks]
+  - heading: "Schedule of readings - reading load note"
+    start: '^Schedule of readings:'
+    section_type: readings
+    tags: [reading-load, 50-pages]
+  - heading: "Week 1 readings - What is politics (Plato, Aristotle)"
+    start: '^Week 1:'
+    section_type: schedule
+    week: 1
+    tags: [readings, plato, aristotle, what-is-politics]
+  - heading: "Week 2 readings - Hobbes, Locke, Mill, Marx, Hanisch"
+    start: '^Week 2:'
+    section_type: schedule
+    week: 2
+    tags: [readings, hobbes, locke, mill, marx, hanisch]
+  - heading: "Week 3 - Unit 1 Exam"
+    start: '^Week 3:'
+    section_type: schedule
+    week: 3
+    tags: [readings, exam, unit-1]
+  - heading: "Week 4 readings - Platonic and Aristotelian freedom"
+    start: '^Week 4:'
+    section_type: schedule
+    week: 4
+    tags: [readings, freedom, miller, keyt]
+  - heading: "Week 5 readings - Hobbes, Locke, Rousseau on liberty"
+    start: '^Week 5:'
+    section_type: schedule
+    week: 5
+    tags: [readings, liberty, rousseau, social-contract]
+  - heading: "Week 6 readings - Mill, Berlin, Hirschmann on liberty"
+    start: '^Week 6:'
+    section_type: schedule
+    week: 6
+    tags: [readings, liberty, berlin, two-concepts]
+  - heading: "Week 7 - Unit 2 Exam"
+    start: '^Week 7:'
+    section_type: schedule
+    week: 7
+    tags: [readings, exam, unit-2]
+  - heading: "Week 8 - Fall break, no class"
+    start: '^Week 8:'
+    section_type: schedule
+    week: 8
+    tags: [readings, fall-break, no-class]
+  - heading: "Week 9 readings - Justice in Plato and Aristotle"
+    start: '^Week 9:'
+    section_type: schedule
+    week: 9
+    tags: [readings, justice, plato, aristotle]
+  - heading: "Week 10 readings - Paine, Marx, Wollstonecraft, de Cleyre"
+    start: '^Week 10:'
+    section_type: schedule
+    week: 10
+    tags: [readings, justice, paine, wollstonecraft]
+  - heading: "Week 11 readings - Mill and Rawls on justice"
+    start: '^Week 11:'
+    section_type: schedule
+    week: 11
+    tags: [readings, justice, rawls, utilitarianism]
+  - heading: "Week 12 - Unit 3 Exam"
+    start: '^Week 12:'
+    section_type: schedule
+    week: 12
+    tags: [readings, exam, unit-3]
+  - heading: "Week 13 readings - Antigone and the Apology"
+    start: '^Week 13:'
+    section_type: schedule
+    week: 13
+    tags: [readings, civil-disobedience, sophocles, socrates]
+  - heading: "Week 14 readings - Thoreau, Pankhurst, Gandhi, King"
+    start: '^Week 14:'
+    section_type: schedule
+    week: 14
+    tags: [readings, civil-disobedience, thoreau, gandhi, king]
+  - heading: "Week 15 - Unit 4 Exam"
+    start: '^Week 15:'
+    section_type: schedule
+    week: 15
+    tags: [readings, exam, unit-4]
+  - heading: "Final exam date"
+    start: '^Final exam TBD'
+    section_type: schedule
+    tags: [final-exam, tbd]

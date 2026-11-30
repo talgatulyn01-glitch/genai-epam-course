@@ -1,0 +1,66 @@
+doc_id: CSCI408
+source_file: CSCI408_senior_project1_fall2026.pdf
+title: "CSCI 408 Senior Project I - Syllabus, Fall 2026"
+course_code: CSCI 408
+course_name: Senior Project I
+school: School of Engineering and Digital Sciences - Department of Computer Science
+term: Fall 2026
+language: en
+doc_type: syllabus
+authority: canonical
+last_updated: 2026-08-01
+instructors:
+  - "Prof. Dr. Adnan Yazici <adnan.yazici@nu.edu.kz>"
+  - "Assist. Prof. Nguyen Anh Tu <tu.nguyen@nu.edu.kz>"
+tags: [computer-science, capstone, group-project, fall2026]
+
+drop_lines:
+  - '^\d{1,2}$'
+
+sections:
+  - heading: "Document header"
+    start: '^NAZARBAYEV UNIVERSITY'
+    section_type: course_facts
+    tags: [header]
+  - heading: "Introduction and project types"
+    start: '^Introduction$'
+    section_type: course_description
+    tags: [project-scope, team-size, advisor, gantt]
+  - heading: "Instructors and contacts"
+    start: '^Instructors '
+    section_type: staff_contact
+    tags: [contact, email]
+  - heading: "Course description"
+    start: '^Description\s'
+    section_type: course_description
+  - heading: "Prerequisites"
+    start: '^Prerequisite '
+    section_type: course_facts
+    tags: [prerequisite]
+  - heading: "Course learning outcomes"
+    start: '^Course\s+By the end of the course'
+    section_type: learning_outcomes
+  - heading: "Weekly schedule"
+    start: '^Weekly\s+Week#'
+    section_type: schedule
+    tags: [weekly-plan]
+  - heading: "Project complexity coefficient"
+    start: '^Project\s+The advisors'
+    section_type: assessment
+    tags: [grading, coefficient, complexity]
+  - heading: "Grading breakdown"
+    start: '^Grading$'
+    section_type: assessment
+    tags: [grading, weights, who-grades]
+  - heading: "Key course dates"
+    start: '^Key Course'
+    section_type: schedule
+    tags: [deadlines, milestones]
+  - heading: "Course rules"
+    start: '^Course Rules$'
+    section_type: policy
+    tags: [late-submission, group-work, individual-evaluation, academic-dishonesty]
+  - heading: "Plagiarism definition and consequences"
+    start: '^Plagiarism is '
+    section_type: integrity_policy
+    tags: [plagiarism, citation]
