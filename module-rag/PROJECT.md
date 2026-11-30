@@ -10,8 +10,8 @@
 | **Captured output** | [docs/DEMO.md](docs/DEMO.md) — a real run, transcribed |
 | **Tests** | 35 unit and integration tests (`make test`) |
 | **Vector database** | Qdrant 1.x, run locally in Docker (`docker compose up -d`) |
-| **Embeddings** | Google `gemini-embedding-001` at 1536-d through its OpenAI-compatible endpoint (free tier). The same client also drives OpenAI `text-embedding-3-small` and EPAM DIAL. An offline lexical fallback is included |
-| **LLM** | Google `gemini-3.5-flash-lite` through the same OpenAI-compatible client, which also drives DIAL and OpenAI. An offline extractive fallback is included |
+| **Embeddings** | Demo video: OpenAI `text-embedding-3-small` (1536-d). Evaluation (§7): Google `gemini-embedding-001` (1536-d, free tier). One OpenAI-compatible client drives both, plus EPAM DIAL. An offline lexical fallback is included |
+| **LLM** | Demo video: OpenAI `gpt-4o-mini`. Evaluation: Google `gemini-3.5-flash-lite`. The same client also drives EPAM DIAL. An offline extractive fallback is included |
 | **UI** | Streamlit web app + CLI |
 | **Dataset** | 7 documents, 106 sections, **146 chunks**, 13,338 indexed words, 2 languages |
 | **Evaluation** | 35 gold questions; with Gemini embeddings: hit@8 100%, MRR 0.961, strict multi-document recall@8 100% |
@@ -102,8 +102,10 @@ OpenAI-compatible surface at `{base}/openai/deployments/{model}/chat/completions
 and Google exposes Gemini at
 `https://generativelanguage.googleapis.com/v1beta/openai/`. One client class
 therefore drives DIAL, OpenAI and Gemini; only `base_url` and the auth header
-differ. The submitted build runs on the Gemini free tier, because it needs no
-paid key.
+differ. The evaluation in §7 ran on the Gemini free tier. The demo video runs
+on OpenAI (`text-embedding-3-small`, `gpt-4o-mini`), because the free tier's
+daily embedding quota ran out on recording day. Switching took `.env` changes
+and one re-ingest, with no code change, which is the point of the design.
 
 ## 4. Dataset
 
@@ -197,7 +199,7 @@ flattened to one row per line, and splitting mid-row would strand a percentage
 from its label.
 
 ### Embeddings
-The submitted configuration uses Google `gemini-embedding-001` at **1536
+The evaluation (§7) used Google `gemini-embedding-001` at **1536
 dimensions**, requested via the `dimensions` parameter
 (`EMBEDDING_SEND_DIMENSIONS=true`). The model natively produces 3072-d vectors
 and supports Matryoshka shortening, so 1536 halves storage and keeps nearly all
@@ -210,8 +212,9 @@ to `EMBEDDING_RPM=90`. On a 429 response it waits for the delay the server
 gives ("retry in N s") instead of a fixed backoff. A full ingest of 146 chunks
 takes about two minutes.
 
-The same client runs OpenAI `text-embedding-3-small` (`EMBEDDINGS_PROVIDER=openai`
-with no base URL) and EPAM DIAL deployments (`EMBEDDINGS_PROVIDER=dial`).
+The demo video uses OpenAI `text-embedding-3-small` at 1536 dimensions through
+the same client (`EMBEDDINGS_PROVIDER=openai`, no base URL). EPAM DIAL
+deployments work the same way (`EMBEDDINGS_PROVIDER=dial`).
 
 The offline embedder is signed feature hashing over word unigrams plus character
 4-grams, L2-normalised, with a conservative one-layer Kazakh suffix stripper
@@ -378,10 +381,13 @@ it can be enabled once a model shows positive separation.
 
 **Credentials** — one of:
 
-- `OPENAI_API_KEY` with `EMBEDDINGS_PROVIDER=openai`, `LLM_PROVIDER=openai`
+- **OpenAI (used in the demo video)**: `OPENAI_API_KEY` with
+  `EMBEDDINGS_PROVIDER=openai`, `EMBEDDING_MODEL=text-embedding-3-small`,
+  `LLM_PROVIDER=openai`, `LLM_MODEL=gpt-4o-mini`. Cost for this corpus: about
+  $0.0005 per ingest and about $0.0005 per question.
 - `DIAL_API_KEY` + `DIAL_BASE_URL` with `EMBEDDINGS_PROVIDER=dial`,
   `LLM_PROVIDER=dial`
-- **free hosted (the submitted configuration)**: Google Gemini's
+- **free hosted (used for the evaluation in §7)**: Google Gemini's
   OpenAI-compatible endpoint
   (`OPENAI_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai/`,
   `EMBEDDING_MODEL=gemini-embedding-001`, `EMBEDDING_DIM=1536`,
@@ -452,6 +458,7 @@ benchmark.
   the clients detect the daily quota and fail with a clear message instead of
   retrying. The same limit stopped the answer-level evaluation
   (`--with-answers`) during this build, so §7 reports retrieval metrics only.
+  It also ran out on recording day, which is why the demo video uses OpenAI.
 - Free-tier chat models get overloaded (503) at busy times.
 - Google retires model names without notice. `gemini-2.5-flash` was listed by
   the API but returned 404.
@@ -499,9 +506,9 @@ and the system is built to say so rather than fill the gap.
 | 1 | Project description `.md` | this file |
 | 2 | Source data files prepared | `data/source/` (originals), `data/annotations/` (metadata + markers), `data/authored/` (translation + derived notes), `data/raw/` (generated dataset), `scripts/convert_sources.py`, `scripts/verify_dataset.py` |
 | 3 | Local DB with vector search | `docker-compose.yml` (Qdrant on :6333); `syllabus_rag/vectordb.py`; embedded fallback via `QDRANT_MODE=local` |
-| 4 | Embeddings client | `syllabus_rag/embeddings.py` — Gemini `gemini-embedding-001` 1536-d (submitted) / OpenAI / DIAL / offline hashing |
+| 4 | Embeddings client | `syllabus_rag/embeddings.py` — OpenAI `text-embedding-3-small` 1536-d (demo) / Gemini `gemini-embedding-001` 1536-d (evaluation) / DIAL / offline hashing |
 | 5 | DB filled by automation | `syllabus_rag/ingest.py`, `python -m syllabus_rag.cli ingest`; writes `data/index_report.json` |
-| 6 | LLM client | `syllabus_rag/llm.py` — Gemini `gemini-3.5-flash-lite` (submitted) / DIAL / OpenAI / offline extractive |
+| 6 | LLM client | `syllabus_rag/llm.py` — OpenAI `gpt-4o-mini` (demo) / Gemini `gemini-3.5-flash-lite` (evaluation) / DIAL / offline extractive |
 | 7 | UI | `syllabus_rag/app.py` (Streamlit) and `syllabus_rag/cli.py` (CLI) |
 | 8 | Joined RAG system | `syllabus_rag/rag.py` — embed → hybrid search → fenced context → LLM → cited answer |
 | 9 | Video | link at the top of this file; shot list in `docs/VIDEO.md` |

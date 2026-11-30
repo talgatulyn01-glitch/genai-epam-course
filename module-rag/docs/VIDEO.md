@@ -10,7 +10,7 @@ In PowerShell, with the venv activated and Docker Desktop running:
 
 ```powershell
 docker compose up -d                       # Qdrant; the index persists in .qdrant_storage
-python -m syllabus_rag.cli stats           # expect 146 points, gemini-embedding-001 (dim=1536)
+python -m syllabus_rag.cli stats           # expect 146 points, text-embedding-3-small (dim=1536)
 streamlit run syllabus_rag/app.py          # leave it running in a browser tab
 ```
 
@@ -85,20 +85,21 @@ python -m syllabus_rag.cli stats
 Don't run `ingest` on camera. It takes about two minutes on the free tier.
 `stats` and the report file show its result instantly.
 
-> "The embeddings client uses Google's gemini-embedding-001 through its
-> OpenAI-compatible endpoint, shortened to 1536 dimensions. The same client
-> runs OpenAI, DIAL, or an offline fallback. The ingest script chunks on
+> "The embeddings client is provider-agnostic. This demo runs OpenAI
+> text-embedding-3-small at 1536 dimensions; I evaluated with Google's
+> gemini-embedding-001 through the same code, and it also runs DIAL or an
+> offline fallback. Only the config changes. The ingest script chunks on
 > section boundaries and puts a provenance header on every chunk, so 'final exam
 > 20 percent' isn't ambiguous across four similar syllabuses. Then it embeds
-> and upserts: 146 chunks, paced to stay under the free tier's rate limit."
+> and upserts: 146 chunks."
 
 ## 1:30–1:45 — LLM client (requirement 6)
 
 **On screen:** `syllabus_rag/llm.py`.
 
-> "The LLM client is OpenAI-compatible too, so Gemini, DIAL and OpenAI all go
-> through one class; only the base URL and the key change. I use Gemini 3.5
-> Flash-Lite at temperature 0.1, with a timeout and retries that respect the
+> "The LLM client is OpenAI-compatible too, so OpenAI, Gemini and DIAL all go
+> through one class; only the base URL and the key change. Here it's GPT-4o
+> mini at temperature 0.1, with a timeout and retries that respect the
 > provider's rate limits."
 
 ## 1:45–2:35 — The system working (requirements 7 and 8)
@@ -147,7 +148,7 @@ python -m scripts.injection_demo
 
 ## 2:55–3:00 — Close
 
-> "Measured on 35 gold questions with Gemini embeddings: the right document is
+> "Measured on 35 gold questions, with Gemini embeddings: the right document is
 > in the top eight every time, MRR is 0.96, and on multi-document questions
 > hybrid search finds all the needed courses where dense-only finds two out of
 > three. Numbers, dataset and limitations are all in PROJECT.md."

@@ -14,14 +14,15 @@ original and in English translation.
 
 ```bash
 pip install -r requirements.txt
-cp .env.example .env            # then fill in a provider: the submitted build uses
-                                # the Gemini free-tier block in .env.example
+cp .env.example .env            # then fill in a provider: OPENAI_API_KEY alone is
+                                # enough (the demo uses OpenAI); the Gemini free-tier
+                                # block in .env.example was used for the evaluation
 
 docker compose up -d            # Qdrant on :6333 (Docker Desktop on Windows)
 curl localhost:6333/healthz
 
 python -m scripts.verify_dataset    # proves the committed dataset matches the sources
-python -m syllabus_rag.cli ingest --recreate   # ~2 min on the Gemini free tier
+python -m syllabus_rag.cli ingest --recreate   # ~15 s on OpenAI, ~2 min on Gemini free tier
 
 streamlit run syllabus_rag/app.py                              # web UI
 python -m syllabus_rag.cli ask "Which courses let me use AI?"   # CLI

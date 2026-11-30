@@ -95,7 +95,7 @@ commit "security: demonstrate and defend the prompt injection in the PLS 120 syl
   scripts/injection_demo.py
 
 commit "step 1: project description, requirement map, transcripts and video shot list" \
-  PROJECT.md README.md HANDOFF.md docs scripts/init_git.sh
+  PROJECT.md README.md docs scripts/init_git.sh
 
 # anything not explicitly listed above (index report, eval results, ...)
 if [ -n "$(git status --porcelain -- .)" ]; then

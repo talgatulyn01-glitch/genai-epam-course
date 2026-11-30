@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:55:06",
+  "generated_at": "2026-11-30T18:52:55",
   "documents": [
     "CSCI408",
     "DERIVED_grade_scales",
@@ -11,7 +11,7 @@
   ],
   "chunks": 146,
   "points_in_collection": 146,
-  "embedder": "openai:gemini-embedding-001",
+  "embedder": "openai:text-embedding-3-small",
   "embedding_dim": 1536,
   "hybrid_sparse_vectors": 146,
   "by_course": {
@@ -58,8 +58,8 @@
     "max": 175
   },
   "timing_seconds": {
-    "embedding": 96.64,
-    "upsert": 0.32,
-    "total": 105.64
+    "embedding": 2.06,
+    "upsert": 0.28,
+    "total": 11.23
   }
 }
