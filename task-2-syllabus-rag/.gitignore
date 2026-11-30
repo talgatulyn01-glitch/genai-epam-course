@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+
+# Qdrant data directories (Docker volume and embedded mode)
+.qdrant_storage/
+.qdrant_local/
+
+# data/raw and data/extracted ARE committed: they are the generated dataset and
+# the extraction the verifier checks against, so a reviewer can inspect and
+# verify without running the converter first.
+.pytest_cache/
