@@ -1,0 +1,6 @@
+# Iteration 1 - stricter grounded prompt (per-course coverage, no inference,
+# explicit conflicts). Everything else identical to baseline.
+extends: baseline
+description: Baseline + PROMPT_VARIANT=strict (rag.STRICT_RULES appended to the system prompt).
+settings:
+  prompt_variant: strict

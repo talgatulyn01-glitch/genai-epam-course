@@ -1,0 +1,9 @@
+# Iteration 3 - iteration 2 with the original query's result list weighted 2x
+# in the cross-query RRF. Hypothesis: plain RRF let four per-course queries
+# outvote the student's own query at the top ranks (k=3 recall fell
+# 0.871 -> 0.819); doubling the original's weight should protect top-rank
+# precision while keeping the k=8 coverage gain. Value fixed a priori (not tuned).
+extends: iter2_query_rewrite
+description: iter2 + REWRITE_ORIGINAL_WEIGHT=2 (weighted RRF across rewritten queries).
+settings:
+  rewrite_original_weight: 2.0

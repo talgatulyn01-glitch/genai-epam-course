@@ -1,0 +1,104 @@
+{
+  "conditions": {
+    "k=3": {
+      "n_questions": 71,
+      "k": 3,
+      "evidence_recall": 0.8708333333333333,
+      "evidence_recall_multi_hop": 0.7166666666666667,
+      "precision": 0.4222222222222222,
+      "hit_rate": 0.9333333333333333,
+      "mrr": 0.8055555555555556,
+      "ndcg": 0.7210172592532746,
+      "full_recall_rate": 0.8,
+      "doc_hit": 0.95,
+      "retrieval_ms_p50": 236.9,
+      "retrieval_ms_p95": 292.7,
+      "oos_separation": -0.3116,
+      "by_category": {
+        "ambiguous": {
+          "n": 6,
+          "evidence_recall": 0.9166666666666666
+        },
+        "easy": {
+          "n": 39,
+          "evidence_recall": 0.9230769230769231
+        },
+        "multi_hop": {
+          "n": 15,
+          "evidence_recall": 0.7166666666666667
+        },
+        "unanswerable": {
+          "n": 11,
+          "evidence_recall": null
+        }
+      }
+    },
+    "k=5": {
+      "n_questions": 71,
+      "k": 5,
+      "evidence_recall": 0.8805555555555556,
+      "evidence_recall_multi_hop": 0.7555555555555556,
+      "precision": 0.2966666666666667,
+      "hit_rate": 0.9333333333333333,
+      "mrr": 0.8055555555555556,
+      "ndcg": 0.7262452196984918,
+      "full_recall_rate": 0.8166666666666667,
+      "doc_hit": 0.9833333333333333,
+      "retrieval_ms_p50": 235.1,
+      "retrieval_ms_p95": 261.35,
+      "oos_separation": -0.3116,
+      "by_category": {
+        "ambiguous": {
+          "n": 6,
+          "evidence_recall": 0.9166666666666666
+        },
+        "easy": {
+          "n": 39,
+          "evidence_recall": 0.9230769230769231
+        },
+        "multi_hop": {
+          "n": 15,
+          "evidence_recall": 0.7555555555555556
+        },
+        "unanswerable": {
+          "n": 11,
+          "evidence_recall": null
+        }
+      }
+    },
+    "mode=dense": {
+      "n_questions": 71,
+      "k": 8,
+      "evidence_recall": 0.9,
+      "evidence_recall_multi_hop": 0.8666666666666667,
+      "precision": 0.22291666666666668,
+      "hit_rate": 0.9333333333333333,
+      "mrr": 0.8172222222222222,
+      "ndcg": 0.7351674663358565,
+      "full_recall_rate": 0.8666666666666667,
+      "doc_hit": 1.0,
+      "retrieval_ms_p50": 230.3,
+      "retrieval_ms_p95": 300.95,
+      "oos_separation": -0.3116,
+      "by_category": {
+        "ambiguous": {
+          "n": 6,
+          "evidence_recall": 1.0
+        },
+        "easy": {
+          "n": 39,
+          "evidence_recall": 0.8974358974358975
+        },
+        "multi_hop": {
+          "n": 15,
+          "evidence_recall": 0.8666666666666667
+        },
+        "unanswerable": {
+          "n": 11,
+          "evidence_recall": null
+        }
+      }
+    }
+  },
+  "load": null
+}

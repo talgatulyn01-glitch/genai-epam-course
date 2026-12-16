@@ -1,0 +1,6 @@
+# Iteration 2 - keep the strict prompt (iteration 1 winner) and add LLM query
+# rewriting + per-course decomposition, fused by RRF with the original query.
+extends: iter1_strict_prompt
+description: iter1 + QUERY_REWRITE=multi (syllabus_rag/query_rewrite.py, retrieval.rrf_fuse).
+settings:
+  query_rewrite: multi

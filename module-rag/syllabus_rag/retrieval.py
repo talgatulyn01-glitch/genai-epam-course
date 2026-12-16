@@ -3,11 +3,13 @@ from __future__ import annotations
 
 import re
 import time
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Any
 
 from .config import Settings, settings as default_settings
 from .embeddings import Embedder
+from .llm import LLMClient
+from .query_rewrite import rewrite_queries
 from .textutil import bm25_query_vector
 from .vectordb import QdrantStore
 
@@ -42,13 +44,40 @@ class RetrievalResult:
     embed_ms: float
     search_ms: float
     dense_top_score: float = 0.0   # real cosine, usable as a confidence gate
+    rewrite_ms: float = 0.0        # QUERY_REWRITE=multi only
+    queries: list[str] = field(default_factory=list)
+
+
+@dataclass
+class _Fused:
+    """Minimal stand-in for a Qdrant ScoredPoint after cross-query fusion."""
+    id: Any
+    score: float
+    payload: dict
+
+
+def rrf_fuse(lists: list[list], k: int = 60, weights: list[float] | None = None) -> list[_Fused]:
+    """(Weighted) Reciprocal Rank Fusion of ranked point lists:
+    score = sum_i w_i / (k + rank_i). Ties keep first-seen order, so the result
+    is deterministic. weights=None means every list has weight 1."""
+    scores: dict[Any, float] = {}
+    payloads: dict[Any, dict] = {}
+    for li, pts in enumerate(lists):
+        w = 1.0 if weights is None else weights[li]
+        for rank, p in enumerate(pts, start=1):
+            scores[p.id] = scores.get(p.id, 0.0) + w / (k + rank)
+            payloads.setdefault(p.id, p.payload or {})
+    order = sorted(scores, key=lambda pid: scores[pid], reverse=True)
+    return [_Fused(pid, scores[pid], payloads[pid]) for pid in order]
 
 
 class Retriever:
-    def __init__(self, store: QdrantStore, embedder: Embedder, cfg: Settings | None = None):
+    def __init__(self, store: QdrantStore, embedder: Embedder, cfg: Settings | None = None,
+                 llm: LLMClient | None = None):
         self.store = store
         self.embedder = embedder
         self.cfg = cfg or default_settings
+        self.llm = llm  # only used when QUERY_REWRITE=multi
         self._known_codes: set[str] | None = None
 
     # ------------------------------------------------------------- course hint
@@ -100,13 +129,28 @@ class Retriever:
                 self.canonical_course(filters["course_code"]) or filters["course_code"]
             )
 
+        explicit = dict(filters)  # caller-supplied filters apply to every query
         if auto_course_filter and "course_code" not in filters:
             hinted = self.detect_course(query)
             if hinted:
                 filters["course_code"] = hinted
 
+        # Enhancement (QUERY_REWRITE=multi, REPORT.md section 11): extra
+        # rewritten / per-course queries. Off by default -> `extra` is empty
+        # and the code below is exactly the original single-query path.
+        extra: list[str] = []
+        rewrite_ms = 0.0
+        if cfg.query_rewrite == "multi" and self.llm is not None:
+            tr = time.perf_counter()
+            extra = rewrite_queries(self.llm, query)
+            rewrite_ms = (time.perf_counter() - tr) * 1000
+
         t0 = time.perf_counter()
-        qvec = self.embedder.embed_query(query)
+        if extra:
+            vecs = self.embedder.embed_queries([query] + extra)
+            qvec = vecs[0]
+        else:
+            qvec = self.embedder.embed_query(query)
         t1 = time.perf_counter()
         sparse = bm25_query_vector(query) if hybrid else None
         points = self.store.search(
@@ -116,6 +160,25 @@ class Retriever:
             filters=filters or None,
             hybrid=hybrid,
         )
+        if extra:
+            lists = [points]
+            for q, vec in zip(extra, vecs[1:]):
+                qf = dict(explicit)
+                if auto_course_filter and "course_code" not in qf:
+                    hinted = self.detect_course(q)
+                    if hinted:
+                        qf["course_code"] = hinted
+                lists.append(self.store.search(
+                    dense_vector=vec,
+                    sparse_vector=bm25_query_vector(q) if hybrid else None,
+                    limit=cfg.candidate_k,
+                    filters=qf or None,
+                    hybrid=hybrid,
+                ))
+            # Original query's list weighted by REWRITE_ORIGINAL_WEIGHT (1.0 =
+            # plain RRF, the iteration-2 behaviour; see REPORT.md section 11).
+            weights = [cfg.rewrite_original_weight] + [1.0] * (len(lists) - 1)
+            points = rrf_fuse(lists, weights=weights)
         t2 = time.perf_counter()
 
         # One extra dense-only probe gives a similarity we can threshold even
@@ -142,6 +205,8 @@ class Retriever:
             embed_ms=(t1 - t0) * 1000,
             search_ms=(t2 - t1) * 1000,
             dense_top_score=dense_top,
+            rewrite_ms=rewrite_ms,
+            queries=[query] + extra,
         )
 
     def _postprocess(self, points, top_k: int) -> list[Retrieved]:
