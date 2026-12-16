@@ -73,6 +73,11 @@ class Settings:
     # Seconds per chat request before giving up (SDK default is 600).
     llm_timeout: float = field(default_factory=lambda: _f("LLM_TIMEOUT", 60.0))
     llm_max_tokens: int = field(default_factory=lambda: _i("LLM_MAX_TOKENS", 900))
+    # Optional sampling seed sent with every chat request. Unset by default
+    # (production behaviour unchanged); the evaluation harness sets it.
+    llm_seed: int | None = field(
+        default_factory=lambda: int(os.environ["LLM_SEED"]) if os.getenv("LLM_SEED") else None
+    )
     dial_api_key: str | None = field(
         default_factory=lambda: os.getenv("DIAL_API_KEY") or None
     )
@@ -100,6 +105,17 @@ class Settings:
     chunk_words: int = field(default_factory=lambda: _i("CHUNK_WORDS", 170))
     chunk_overlap_words: int = field(default_factory=lambda: _i("CHUNK_OVERLAP_WORDS", 40))
     fence_context: bool = field(default_factory=lambda: _b("FENCE_CONTEXT", True))
+    # --- enhancements (REPORT.md); defaults keep the original behaviour ------
+    # "default" | "strict": strict appends per-course coverage, no-inference
+    # and conflict-reporting rules to the system prompt (rag.STRICT_RULES).
+    prompt_variant: str = field(default_factory=lambda: os.getenv("PROMPT_VARIANT", "default"))
+    # "off" | "multi": multi adds one LLM call that rewrites the question into
+    # 1-4 clean, per-course search queries; their result lists are fused with
+    # the original query's by RRF (syllabus_rag/query_rewrite.py).
+    query_rewrite: str = field(default_factory=lambda: os.getenv("QUERY_REWRITE", "off"))
+    # RRF weight of the ORIGINAL query's result list when QUERY_REWRITE=multi
+    # (rewritten queries weigh 1.0 each). 1.0 = plain RRF.
+    rewrite_original_weight: float = field(default_factory=lambda: _f("REWRITE_ORIGINAL_WEIGHT", 1.0))
     # --- derived -----------------------------------------------------------
     @property
     def embeddings_offline(self) -> bool:

@@ -33,6 +33,11 @@ class Embedder:
     def embed_query(self, text: str) -> list[float]:
         return self.embed_documents([text])[0]
 
+    def embed_queries(self, texts: Sequence[str]) -> list[list[float]]:
+        """Several queries at once (used by QUERY_REWRITE=multi). Backends that
+        batch override this so N queries cost one round trip, not N."""
+        return [self.embed_query(t) for t in texts]
+
 
 class HashingEmbedder(Embedder):
     """Signed feature hashing over word unigrams + character 4-grams."""
@@ -117,6 +122,9 @@ class OpenAICompatibleEmbedder(Embedder):
                     print(f"      rate limited - waiting {wait:.0f}s before retrying", flush=True)
                 time.sleep(wait)
         raise RuntimeError(f"embedding request failed after retries: {last_err}")
+
+    def embed_queries(self, texts: Sequence[str]) -> list[list[float]]:
+        return self._create(list(texts))  # one API call for all queries
 
     def embed_documents(self, texts: Sequence[str]) -> list[list[float]]:
         # Proactive pacing for per-minute quotas that count each input text as

@@ -1,6 +1,7 @@
 """LLM client. EPAM DIAL, OpenAI, or an offline extractive fallback."""
 from __future__ import annotations
 
+import threading
 import time
 from typing import Sequence
 
@@ -16,6 +17,12 @@ class LLMClient:
     def chat(self, messages: Sequence[Message]) -> str:
         raise NotImplementedError
 
+    @property
+    def last_usage(self) -> dict:
+        """Token usage of this thread's most recent chat() call (zeros if none)."""
+        tls = getattr(self, "_tls", None)
+        return dict(getattr(tls, "usage", None) or {"prompt_tokens": 0, "completion_tokens": 0})
+
 
 class OpenAICompatibleLLM(LLMClient):
     """DIAL exposes an OpenAI-compatible surface at
@@ -27,6 +34,7 @@ class OpenAICompatibleLLM(LLMClient):
 
         self.cfg = cfg
         self.model = cfg.llm_model
+        self._tls = threading.local()
 
         if cfg.llm_provider == "dial":
             if not cfg.dial_api_key:
@@ -57,6 +65,12 @@ class OpenAICompatibleLLM(LLMClient):
 
     def chat(self, messages: Sequence[Message]) -> str:
         last_err: Exception | None = None
+        kwargs: dict = {}
+        # Optional sampling seed (LLM_SEED). Unset in production; the
+        # evaluation harness sets it so repeated runs are as stable as the
+        # provider allows.
+        if self.cfg.llm_seed is not None:
+            kwargs["seed"] = self.cfg.llm_seed
         for attempt in range(3):
             try:
                 resp = self.client.chat.completions.create(
@@ -64,7 +78,15 @@ class OpenAICompatibleLLM(LLMClient):
                     messages=list(messages),
                     temperature=self.cfg.llm_temperature,
                     max_tokens=self.cfg.llm_max_tokens,
+                    **kwargs,
                 )
+                # Token usage of the most recent call, per thread, so the
+                # evaluator can report tokens/cost per query (also under load).
+                u = getattr(resp, "usage", None)
+                self._tls.usage = {
+                    "prompt_tokens": getattr(u, "prompt_tokens", 0) or 0,
+                    "completion_tokens": getattr(u, "completion_tokens", 0) or 0,
+                }
                 return (resp.choices[0].message.content or "").strip()
             except Exception as exc:
                 last_err = exc

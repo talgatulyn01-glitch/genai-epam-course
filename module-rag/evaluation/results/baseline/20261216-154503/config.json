@@ -1,0 +1,134 @@
+{
+  "config_name": "baseline",
+  "config": {
+    "description": "Production pipeline as shipped - hybrid dense+BM25 search with RRF fusion, candidate_k 24, per-document cap 2 + backfill, top_k 8, fenced context, gpt-4o-mini generation.\n",
+    "seed": 42,
+    "settings": {
+      "qdrant_mode": "local",
+      "qdrant_path": ".qdrant_eval",
+      "llm_temperature": 0.0,
+      "llm_seed": 42
+    },
+    "judge": {
+      "model": "gpt-4.1-2025-04-14"
+    },
+    "prices": {
+      "gpt-4o-mini": {
+        "input": 0.15,
+        "output": 0.6
+      },
+      "gpt-4.1-2025-04-14": {
+        "input": 2.0,
+        "output": 8.0
+      },
+      "gpt-4.1-mini": {
+        "input": 0.4,
+        "output": 1.6
+      }
+    },
+    "conditions": {
+      "top_k": [
+        3,
+        5,
+        8
+      ],
+      "query_variants": [
+        "paraphrase",
+        "typos",
+        "noisy"
+      ],
+      "chunking": [
+        [
+          100,
+          25
+        ],
+        [
+          170,
+          40
+        ],
+        [
+          300,
+          60
+        ]
+      ],
+      "retrieval_mode": [
+        "dense"
+      ],
+      "concurrency": {
+        "workers": [
+          1,
+          4,
+          8
+        ],
+        "n_questions": 20
+      }
+    },
+    "name": "baseline"
+  },
+  "settings": {
+    "root": "C:\\dev\\syllabus-rag",
+    "source_dir": "C:\\dev\\syllabus-rag\\data\\source",
+    "annotations_dir": "C:\\dev\\syllabus-rag\\data\\annotations",
+    "raw_dir": "C:\\dev\\syllabus-rag\\data\\raw",
+    "eval_dir": "C:\\dev\\syllabus-rag\\data\\eval",
+    "qdrant_mode": "local",
+    "qdrant_url": "http://localhost:6333",
+    "qdrant_path": ".qdrant_eval",
+    "collection": "syllabus_kb_openai",
+    "embeddings_provider": "openai",
+    "embedding_model": "text-embedding-3-small",
+    "embedding_dim": 1536,
+    "embedding_batch": 64,
+    "embedding_rpm": 0,
+    "embedding_send_dimensions": "auto",
+    "openai_base_url": null,
+    "llm_provider": "openai",
+    "llm_model": "gpt-4o-mini",
+    "llm_temperature": 0.0,
+    "llm_timeout": 60.0,
+    "llm_max_tokens": 900,
+    "llm_seed": 42,
+    "dial_base_url": "https://ai-proxy.lab.epam.com",
+    "dial_api_version": "2024-02-01",
+    "top_k": 8,
+    "candidate_k": 24,
+    "min_score": 0.0,
+    "max_chunks_per_doc": 2,
+    "hybrid": true,
+    "oos_gate": false,
+    "min_dense_score": 0.0,
+    "chunk_words": 170,
+    "chunk_overlap_words": 40,
+    "fence_context": true
+  },
+  "seed": 42,
+  "only": [],
+  "limit": 0,
+  "dataset": {
+    "path": "evaluation\\dataset\\eval_set.json",
+    "sha256": "7ee8fb70c8af06f4",
+    "questions": 71
+  },
+  "code_sha256": "3ed37988474c409e",
+  "embedder": "openai:text-embedding-3-small",
+  "llm": "openai:gpt-4o-mini",
+  "judge": {
+    "model": "gpt-4.1-2025-04-14",
+    "usage": {
+      "prompt_tokens": 301556,
+      "completion_tokens": 20592,
+      "calls": 330,
+      "cache_hits": 25
+    },
+    "cost_usd": 0.767848
+  },
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "openai": "3.60.0",
+    "qdrant-client": "1.20.0",
+    "PyYAML": "6.0.4"
+  },
+  "started": "2026-12-16T15:45:03",
+  "duration_s": 732.6
+}

@@ -11,3 +11,9 @@ __pycache__/
 # the extraction the verifier checks against, so a reviewer can inspect and
 # verify without running the converter first.
 .pytest_cache/
+
+# Evaluation harness: embedded Qdrant index and the (large) embedding cache are
+# rebuilt on demand by evaluation/run_eval.py. Judge verdicts are small and kept.
+.qdrant_eval/
+evaluation/cache/emb_*.jsonl
+evaluation/results/*.log
