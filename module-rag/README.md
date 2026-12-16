@@ -6,6 +6,7 @@ reference notes. Bilingual: KAZ 378 is in Kazakh and is indexed both in the
 original and in English translation.
 
 - **[PROJECT.md](PROJECT.md)** — full write-up: idea, design, dataset, measurements, limitations
+- **[REPORT.md](REPORT.md)** — Advanced-RAG study: metrics, automated evaluation, enhancements and results
 - **[docs/GRADING.md](docs/GRADING.md)** — each assignment requirement mapped to its artifact and the command that proves it
 
 ## Quick start
@@ -76,6 +77,8 @@ from the quick start directly):
 | `make ui` | Streamlit interface |
 | `make ask Q="..."` | one question from the CLI |
 | `make eval` | retrieval metrics against the 35-question gold set |
+| `python evaluation/run_eval.py --config baseline` | evidence-level + LLM-judged evaluation under several operating conditions (see [REPORT.md](REPORT.md)) |
+| `python evaluation/compare.py baseline <config>` | side-by-side comparison of two evaluation runs |
 | `make injection-demo` | prompt-injection before/after comparison |
 | `make reset` | drop the local index and generated markdown |
 | `make test` | run the test suite (35 tests) |
